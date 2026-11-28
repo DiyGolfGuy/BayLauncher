@@ -2,7 +2,7 @@
 
 This one file holds everything about BayLauncher, the free game-card launcher for golf-simulator PCs by BA Custom
 Products: instructions for an AI assistant, short answers to common questions, and the complete owner guide.
-It is made from the owner guide, version 2026-11-27 (BayLauncher 1.0.8).
+It is made from the owner guide, version 2026-11-27 (BayLauncher 1.0.9).
 
 ## For people: how to ask an AI about BayLauncher
 
@@ -40,6 +40,9 @@ a Windows 11 PC. Many of them are not computer people. Follow these rules.
   not cover it and point to BA Custom Products (https://www.bacustomproducts.com/). Do not guess.
 - Use the exact names of buttons, pages and settings as written in the guide (they are in bold there). Do not
   invent buttons, menus, settings, file names, command-line switches or version numbers.
+- A line that begins "(Picture in the guide:" describes a numbered screenshot the person can see in the guide, in
+  the printed guide and in the program's own help. You cannot see it, but its words say what each number points
+  at, so you can tell the person which picture to look at and which number.
 - The guide describes the version in its first lines. If the person's program looks different, ask which version
   they have (Settings > About) and suggest updating: the newest setup is always at
   https://github.com/DiyGolfGuy/BayLauncher/releases/latest/download/BayLauncher-Setup.exe.
@@ -161,16 +164,18 @@ bay, **Import settings and pictures...** on the second. Check each card's progra
 
 # The complete BayLauncher owner guide
 
-Version 2026-11-27 (BayLauncher 1.0.8). 16 chapters follow, in the order of the printed guide.
+Version 2026-11-27 (BayLauncher 1.0.9). 16 chapters follow, in the order of the printed guide.
 
 ## Chapter: BayLauncher
 
 **Free game cards for golf-simulator bays, by BA Custom Products.**
 
-> **Version 1.0.7:** making a card no longer needs a folder or a path. **Watch me start it** lets you start your
-> game by hand once while BayLauncher fills in the card, with every program the game needs and the clicks to get to
-> the right screen. You can also pick programs from a list, and **Combine...** puts two single-program cards
-> together. One card is one whole game: the launch monitor's software and the game go on the same card.
+> **New in 1.0.9:** this guide has pictures. Numbered screenshots show where to click, on these pages, in the
+> printed guide and in the help inside the program (**? Help** in Settings). How cards start, click and close has
+> not changed since 1.0.8.
+> Making a card needs no folder or path: **Watch me start it** lets you start your game by hand once while
+> BayLauncher fills in the card, with every program the game needs and the clicks to get to the right screen. One
+> card is one whole game: the launch monitor's software and the game go on the same card.
 > These were checked on a Windows 11 PC with test programs, not with every launch monitor and game: after you make
 > a card, use **Try this card** on your own bay. The separate customer paid Unlock version, 1.1.0, remains unreleased.
 
@@ -179,6 +184,8 @@ program. A guest clicks a card and the game opens. When the game is over, one bu
 BA control box) asks "End this game?", closes the card's selected game group, follows its extra-app closing choices, and brings the
 cards back. Staff get the
 normal Windows desktop with a PIN.
+
+(Picture in the guide: The cards screen guests see, here with three sample cards. (1) The middle card: a click starts that game. (2) Another card: click it, or use the arrow keys or the mouse wheel, to bring it to the middle. (3) The lock button: staff enter their PIN here to open Settings or the Windows desktop.)
 
 ### Get BayLauncher
 **[Download BayLauncher (free)](https://github.com/DiyGolfGuy/BayLauncher/releases/latest/download/BayLauncher-Setup.exe)**,
@@ -392,6 +399,10 @@ chosen, so no guest can set one.
 7. **Start the bay into the cards:** how to turn it on for the bay's Windows account.
 8. **All set.**
 
+(Picture in the guide: The setup's staff PIN page. (1) Type the PIN on the number pad or the keyboard. (2) OK; then type the same PIN once more and press OK again. (3) Next goes on once the PIN is saved.)
+
+(Picture in the guide: The setup's first game card page. (1) Watch me start my game: the easiest way, for any launch monitor and any game. (2) The ready-made setups for GSPro with ProTee AutoStart and TruGolf Multisport, then Another program and Skip. (3) Next.)
+
 Run it again any time: Settings > Tools > **Run the first-time setup again**.
 
 The optional help buttons explain the steps without changing your PIN, card or Windows account. When setup is
@@ -437,6 +448,12 @@ Settings > **Cards** lists the cards in the order they appear. A plain **Play Go
 ### Open Settings
 Click the lock button in the top-right corner of the cards screen, enter the staff PIN, and choose **Settings**.
 
+(Picture in the guide: The staff PIN pad, and the staff menu that follows it. (1) Type the staff PIN. (2) OK. (3) Cancel goes back to the cards. (4) Desktop opens the normal Windows desktop. (5) Settings opens BayLauncher's settings.)
+
+Settings opens on the **Cards** tab:
+
+(Picture in the guide: Settings, the Cards tab, with three sample cards. (1) Your cards, in the order guests see them. (2) Add card opens the guided builder for a new card. (3) Edit with guide opens the selected card in the builder. (4) Test card tries the selected card. (5) Combine puts two cards together into one. (6) Save card saves changes made on this page. (7) Help opens this guide.)
+
 **? Help** opens **Help & ideas**. Browse a chapter, choose a task such as **Arrange windows**, or search for words
 such as OBS, picture-in-picture, closing or desktop. Search works offline and shows the matching guide section.
 **Ctrl+F** selects search; **Clear** returns to all chapters. On a narrow window, a topic picker replaces the chapter
@@ -459,10 +476,14 @@ Give the card a name guests will recognise. Choose a picture, or leave it empty 
 **Show the whole picture** keeps text and QR codes visible; **Fill the card (crop the edges)** may crop them. The preview helps you
 check the choice. These are draft changes until **Save card** succeeds.
 
+(Picture in the guide: The card builder, step 1 of 5. (1) The name guests see on the card. (2) Choose a picture for the card. (3) Next goes to the programs.)
+
 #### Programs to open
 
 Everything this game needs goes on this one card: the launch monitor's software, any connector and the game. Two
 cards cannot run at the same time.
+
+(Picture in the guide: The card builder, step 2 of 5, here with a sample game called GolfSim. (1) A program this card opens. (2) Add another program. (3) Watch me start it: start your game by hand once and BayLauncher fills this page in (on a card that already has programs the button reads Watch me start it again). (4) The ready-made setups for GSPro with ProTee AutoStart and TruGolf Multisport.)
 
 **Easiest: Watch me start it.** Choose **Watch me start it...** and start the game by hand once, the way you do
 today. BayLauncher's windows step aside and your Windows desktop shows. On a bay that starts into the cards, the
@@ -539,6 +560,8 @@ opens ready to play.
 Clicks on the desktop, and clicks in programs that were already open, are not kept. To redo or add a single click
 later, use **Teach this click again...** or **Add a click...** (below).
 
+(Picture in the guide: The card builder, step 3 of 5, with the first of two recorded clicks. (1) How long the mouse rests on the spot before every click. (2) One click, with a picture of the spot and a red ring where it clicks. (3) When this click is made: the recommended choice waits until the screen's words show.)
+
 **What BayLauncher does for each click, when the card starts:**
 
 - It **waits until the game has got to that click's screen**. For a click set to **Then click as soon as the
@@ -585,6 +608,8 @@ this card's clicks wait, BayLauncher clicks those words whenever one of the card
 on waiting for the next click's screen. Windows' own "Do you want to allow changes?" prompts cannot be clicked by
 any program.
 
+(Picture in the guide: The lower part of the same page. (1) Teach this click again redoes one click. (2) Add a click puts a new click at the end. (3) Notices to click away: the words on the buttons of notices that come now and then, one per line.)
+
 **When a click cannot be made.** The clicks stop there and the programs stay open, so guests or staff carry on
 with the mouse. The strip says so, and the log says which click, why, what words BayLauncher read on the screen
 instead, and where it kept a picture of what it saw (`click-not-made-...jpg` in the logs folder). In practice this
@@ -605,6 +630,8 @@ When the game ends, BayLauncher closes every ticked program, so the next guest s
 that belongs to this game under **Closes with the card**. If a guest closes any ticked program that has a window,
 the game ends: BayLauncher closes the rest and the cards come back. That way nobody can close a connector and
 carry on with half a game.
+
+(Picture in the guide: The card builder, step 4 of 5. (1) A ticked program closes with the card. (2) Add name adds a program that is not listed, by the name typed in the box beside it. (3) Learn by opening this card finds the programs the game starts by itself.)
 
 After **Watch me start it**, the list is already filled with what was still running, each with a few words about
 what was seen (its window title, or "works in the background"). Helpers, game stores and programs Windows started
@@ -631,6 +658,8 @@ The last page says in plain words what the card does: what opens when a guest ta
 makes; and what closes when the game ends. **Try this card...** starts the real programs exactly as a guest's tap
 would. Check a normal quit, the back-to-games button, and a second start. For E6, a sport's **Exit Game** must
 leave its launcher menu open; ending the session closes the sport before the launcher.
+
+(Picture in the guide: The card builder, step 5 of 5. (1) Try this card starts the real programs and makes the clicks, as a guest's tap would. (2) Save card keeps the card. (3) Cancel leaves your saved cards as they were.)
 
 A window appearing does not prove the game is connected or ready to play. Check that in the game yourself,
 and read any problem reported by the test. Finish the test and close its game before saving. **Save card** applies
@@ -981,6 +1010,8 @@ key).
 2. Press the keys (or the control-box button) you want. BayLauncher shows what it captured.
 3. **Save**. The combo works from then on. (A new bay starts with Ctrl+Alt+Home.)
 
+(Picture in the guide: Settings, the General tab. (1) The keys that end a game now. (2) Change: press it, then press the new keys or your control box button. (3) Save. (4) Change the staff PIN.)
+
 ### Use it
 - Press it during a game: **End this game?** appears, with **Yes, end it** and **No, keep playing**.
 - Press it a second time, or choose **Yes, end it**: everything on the card's close list closes and the cards come back.
@@ -998,9 +1029,13 @@ Settings > **Screens** lists every screen Windows knows.
   keeps the original whole artwork, faded on side screens and darker behind the cards, so its QR code stays readable.
   The other backgrounds fill the screen and retain a small BA logo, name and bacustomproducts.com advertising panel.
 
+(Picture in the guide: Settings, the Screens tab, on a PC with one screen. (1) The screens Windows knows. (2) Identify all screens shows a big number on each screen. (3) Use for the carousel puts the cards on the selected screen.)
+
 ### The look
 Settings > **Look** changes how the cards look. Try options and watch the preview; nothing changes on the cards
 screen until you press **Use this look** (**Undo** goes back).
+
+(Picture in the guide: Settings, the Look tab. (1) Layout. (2) Card size. (3) The background behind the cards. (4) The PIN pad's style. The preview on the right shows your choices; Use this look, further down on the left, puts them on the cards screen.)
 - **Free background**: Classic BA Custom Products, three photo-style scenes (Midnight simulator, Golden-hour
   links, Mountain valley) and six drawn backgrounds in full 4K (Green contours, Night range, Dusk hills, Ball
   close-up, Yardage book, Fairway stripes). The preview shows your choice. **Use this look** saves it for the cards and side screens; **Undo** discards unsaved look
@@ -1047,6 +1082,8 @@ There is always a way back. Keep this page handy for staff.
 4. **SAFE.txt**: create an empty file named `SAFE.txt` in `C:\ProgramData\BayLauncher`, then sign out and back in. You
    get the normal desktop. Delete the file and sign in again to go back to the cards.
 
+(Picture in the guide: Way 1, the staff PIN: the PIN pad behind the lock button, and the staff menu that follows it. (1) Type the staff PIN. (2) OK. (3) Cancel goes back to the cards. (4) Desktop opens the normal Windows desktop. (5) Settings opens BayLauncher's settings.)
+
 ### The staff PIN
 - 4 to 8 digits. After 5 wrong tries the PIN pad locks for 5 minutes.
 - Change it in Settings > General > **Change the staff PIN...**.
@@ -1060,6 +1097,8 @@ There is always a way back. Keep this page handy for staff.
 
 Settings > **Tools** > **Export settings and pictures...** saves one file with your cards, look, screens, staff PIN and
 pictures. On the next bay: Settings > Tools > **Import settings and pictures...** and choose that file.
+
+(Picture in the guide: Settings, the Tools tab. (1) Export settings and pictures. (2) Import settings and pictures. (3) Open the logs folder. (4) Run the first-time setup again.)
 
 After importing, check each card's program locations: a program installed in a different folder on the new PC must
 be chosen again with **...**. Screens are matched by Windows' screen names, so check Settings > Screens too.
@@ -1190,4 +1229,4 @@ file's SHA-256 checksum so you can check the file is the one BA Custom Products 
 [Installing](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/installing.md) shows how.
 
 ---
-BayLauncher owner guide for AI assistants, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide for AI assistants, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.

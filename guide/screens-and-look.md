@@ -10,9 +10,17 @@ Settings > **Screens** lists every screen Windows knows.
   keeps the original whole artwork, faded on side screens and darker behind the cards, so its QR code stays readable.
   The other backgrounds fill the screen and retain a small BA logo, name and bacustomproducts.com advertising panel.
 
+![Settings, the Screens tab, on a PC with one screen. (1) The screens Windows knows. (2) Identify all screens shows a big number on each screen. (3) Use for the carousel puts the cards on the selected screen.](img/settings-screens.png)
+
+*Settings, the Screens tab, on a PC with one screen. (1) The screens Windows knows. (2) Identify all screens shows a big number on each screen. (3) Use for the carousel puts the cards on the selected screen.*
+
 ## The look
 Settings > **Look** changes how the cards look. Try options and watch the preview; nothing changes on the cards
 screen until you press **Use this look** (**Undo** goes back).
+
+![Settings, the Look tab. (1) Layout. (2) Card size. (3) The background behind the cards. (4) The PIN pad's style. The preview on the right shows your choices; Use this look, further down on the left, puts them on the cards screen.](img/settings-look.png)
+
+*Settings, the Look tab. (1) Layout. (2) Card size. (3) The background behind the cards. (4) The PIN pad's style. The preview on the right shows your choices; Use this look, further down on the left, puts them on the cards screen.*
 - **Free background**: Classic BA Custom Products, three photo-style scenes (Midnight simulator, Golden-hour
   links, Mountain valley) and six drawn backgrounds in full 4K (Green contours, Night range, Dusk hills, Ball
   close-up, Yardage book, Fairway stripes). The preview shows your choice. **Use this look** saves it for the cards and side screens; **Undo** discards unsaved look
@@ -24,4 +32,4 @@ screen until you press **Use this look** (**Undo** goes back).
 - **Show the "click to play" hint** under the cards.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.

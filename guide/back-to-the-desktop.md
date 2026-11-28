@@ -12,6 +12,10 @@ There is always a way back. Keep this page handy for staff.
 4. **SAFE.txt**: create an empty file named `SAFE.txt` in `C:\ProgramData\BayLauncher`, then sign out and back in. You
    get the normal desktop. Delete the file and sign in again to go back to the cards.
 
+![Way 1, the staff PIN: the PIN pad behind the lock button, and the staff menu that follows it. (1) Type the staff PIN. (2) OK. (3) Cancel goes back to the cards. (4) Desktop opens the normal Windows desktop. (5) Settings opens BayLauncher's settings.](img/staff-pin.jpg)
+
+*Way 1, the staff PIN: the PIN pad behind the lock button, and the staff menu that follows it. (1) Type the staff PIN. (2) OK. (3) Cancel goes back to the cards. (4) Desktop opens the normal Windows desktop. (5) Settings opens BayLauncher's settings.*
+
 ## The staff PIN
 - 4 to 8 digits. After 5 wrong tries the PIN pad locks for 5 minutes.
 - Change it in Settings > General > **Change the staff PIN...**.
@@ -20,4 +24,4 @@ There is always a way back. Keep this page handy for staff.
   one twice. The cards use it within seconds.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.

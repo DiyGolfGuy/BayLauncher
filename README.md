@@ -2,10 +2,12 @@
 
 **Free game cards for golf-simulator bays, by BA Custom Products.**
 
-> **Version 1.0.7:** making a card no longer needs a folder or a path. **Watch me start it** lets you start your
-> game by hand once while BayLauncher fills in the card, with every program the game needs and the clicks to get to
-> the right screen. You can also pick programs from a list, and **Combine...** puts two single-program cards
-> together. One card is one whole game: the launch monitor's software and the game go on the same card.
+> **New in 1.0.9:** this guide has pictures. Numbered screenshots show where to click, on these pages, in the
+> printed guide and in the help inside the program (**? Help** in Settings). How cards start, click and close has
+> not changed since 1.0.8.
+> Making a card needs no folder or path: **Watch me start it** lets you start your game by hand once while
+> BayLauncher fills in the card, with every program the game needs and the clicks to get to the right screen. One
+> card is one whole game: the launch monitor's software and the game go on the same card.
 > These were checked on a Windows 11 PC with test programs, not with every launch monitor and game: after you make
 > a card, use **Try this card** on your own bay. The separate customer paid Unlock version, 1.1.0, remains unreleased.
 
@@ -14,6 +16,10 @@ program. A guest clicks a card and the game opens. When the game is over, one bu
 BA control box) asks "End this game?", closes the card's selected game group, follows its extra-app closing choices, and brings the
 cards back. Staff get the
 normal Windows desktop with a PIN.
+
+![The cards screen guests see, here with three sample cards. (1) The middle card: a click starts that game. (2) Another card: click it, or use the arrow keys or the mouse wheel, to bring it to the middle. (3) The lock button: staff enter their PIN here to open Settings or the Windows desktop.](guide/img/cards-screen.jpg)
+
+*The cards screen guests see, here with three sample cards. (1) The middle card: a click starts that game. (2) Another card: click it, or use the arrow keys or the mouse wheel, to bring it to the middle. (3) The lock button: staff enter their PIN here to open Settings or the Windows desktop.*
 
 ## Get BayLauncher
 **[Download BayLauncher (free)](https://github.com/DiyGolfGuy/BayLauncher/releases/latest/download/BayLauncher-Setup.exe)**,
@@ -129,4 +135,4 @@ GSPro, TruGolf, E6, ProTee and ProTee Labs are trademarks of their owners. BayLa
 endorsed by or sponsored by them. It only starts and closes the programs you set up; it does not change them.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.

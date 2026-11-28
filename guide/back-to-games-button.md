@@ -10,10 +10,14 @@ key).
 2. Press the keys (or the control-box button) you want. BayLauncher shows what it captured.
 3. **Save**. The combo works from then on. (A new bay starts with Ctrl+Alt+Home.)
 
+![Settings, the General tab. (1) The keys that end a game now. (2) Change: press it, then press the new keys or your control box button. (3) Save. (4) Change the staff PIN.](img/settings-general.png)
+
+*Settings, the General tab. (1) The keys that end a game now. (2) Change: press it, then press the new keys or your control box button. (3) Save. (4) Change the staff PIN.*
+
 ## Use it
 - Press it during a game: **End this game?** appears, with **Yes, end it** and **No, keep playing**.
 - Press it a second time, or choose **Yes, end it**: everything on the card's close list closes and the cards come back.
 - No answer: the question closes by itself after a few seconds (Settings > General) and the game keeps running.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.

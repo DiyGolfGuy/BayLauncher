@@ -14,6 +14,16 @@ Settings > **Cards** lists the cards in the order they appear. A plain **Play Go
 ## Open Settings
 Click the lock button in the top-right corner of the cards screen, enter the staff PIN, and choose **Settings**.
 
+![The staff PIN pad, and the staff menu that follows it. (1) Type the staff PIN. (2) OK. (3) Cancel goes back to the cards. (4) Desktop opens the normal Windows desktop. (5) Settings opens BayLauncher's settings.](img/staff-pin.jpg)
+
+*The staff PIN pad, and the staff menu that follows it. (1) Type the staff PIN. (2) OK. (3) Cancel goes back to the cards. (4) Desktop opens the normal Windows desktop. (5) Settings opens BayLauncher's settings.*
+
+Settings opens on the **Cards** tab:
+
+![Settings, the Cards tab, with three sample cards. (1) Your cards, in the order guests see them. (2) Add card opens the guided builder for a new card. (3) Edit with guide opens the selected card in the builder. (4) Test card tries the selected card. (5) Combine puts two cards together into one. (6) Save card saves changes made on this page. (7) Help opens this guide.](img/settings-cards.png)
+
+*Settings, the Cards tab, with three sample cards. (1) Your cards, in the order guests see them. (2) Add card opens the guided builder for a new card. (3) Edit with guide opens the selected card in the builder. (4) Test card tries the selected card. (5) Combine puts two cards together into one. (6) Save card saves changes made on this page. (7) Help opens this guide.*
+
 **? Help** opens **Help & ideas**. Browse a chapter, choose a task such as **Arrange windows**, or search for words
 such as OBS, picture-in-picture, closing or desktop. Search works offline and shows the matching guide section.
 **Ctrl+F** selects search; **Clear** returns to all chapters. On a narrow window, a topic picker replaces the chapter
@@ -36,10 +46,18 @@ Give the card a name guests will recognise. Choose a picture, or leave it empty 
 **Show the whole picture** keeps text and QR codes visible; **Fill the card (crop the edges)** may crop them. The preview helps you
 check the choice. These are draft changes until **Save card** succeeds.
 
+![The card builder, step 1 of 5. (1) The name guests see on the card. (2) Choose a picture for the card. (3) Next goes to the programs.](img/builder-1-name.png)
+
+*The card builder, step 1 of 5. (1) The name guests see on the card. (2) Choose a picture for the card. (3) Next goes to the programs.*
+
 ### Programs to open
 
 Everything this game needs goes on this one card: the launch monitor's software, any connector and the game. Two
 cards cannot run at the same time.
+
+![The card builder, step 2 of 5, here with a sample game called GolfSim. (1) A program this card opens. (2) Add another program. (3) Watch me start it: start your game by hand once and BayLauncher fills this page in (on a card that already has programs the button reads Watch me start it again). (4) The ready-made setups for GSPro with ProTee AutoStart and TruGolf Multisport.](img/builder-2-programs.png)
+
+*The card builder, step 2 of 5, here with a sample game called GolfSim. (1) A program this card opens. (2) Add another program. (3) Watch me start it: start your game by hand once and BayLauncher fills this page in (on a card that already has programs the button reads Watch me start it again). (4) The ready-made setups for GSPro with ProTee AutoStart and TruGolf Multisport.*
 
 **Easiest: Watch me start it.** Choose **Watch me start it...** and start the game by hand once, the way you do
 today. BayLauncher's windows step aside and your Windows desktop shows. On a bay that starts into the cards, the
@@ -116,6 +134,10 @@ opens ready to play.
 Clicks on the desktop, and clicks in programs that were already open, are not kept. To redo or add a single click
 later, use **Teach this click again...** or **Add a click...** (below).
 
+![The card builder, step 3 of 5, with the first of two recorded clicks. (1) How long the mouse rests on the spot before every click. (2) One click, with a picture of the spot and a red ring where it clicks. (3) When this click is made: the recommended choice waits until the screen's words show.](img/builder-3-clicks.png)
+
+*The card builder, step 3 of 5, with the first of two recorded clicks. (1) How long the mouse rests on the spot before every click. (2) One click, with a picture of the spot and a red ring where it clicks. (3) When this click is made: the recommended choice waits until the screen's words show.*
+
 **What BayLauncher does for each click, when the card starts:**
 
 - It **waits until the game has got to that click's screen**. For a click set to **Then click as soon as the
@@ -162,6 +184,10 @@ this card's clicks wait, BayLauncher clicks those words whenever one of the card
 on waiting for the next click's screen. Windows' own "Do you want to allow changes?" prompts cannot be clicked by
 any program.
 
+![The lower part of the same page. (1) Teach this click again redoes one click. (2) Add a click puts a new click at the end. (3) Notices to click away: the words on the buttons of notices that come now and then, one per line.](img/builder-3-clicks-more.png)
+
+*The lower part of the same page. (1) Teach this click again redoes one click. (2) Add a click puts a new click at the end. (3) Notices to click away: the words on the buttons of notices that come now and then, one per line.*
+
 **When a click cannot be made.** The clicks stop there and the programs stay open, so guests or staff carry on
 with the mouse. The strip says so, and the log says which click, why, what words BayLauncher read on the screen
 instead, and where it kept a picture of what it saw (`click-not-made-...jpg` in the logs folder). In practice this
@@ -182,6 +208,10 @@ When the game ends, BayLauncher closes every ticked program, so the next guest s
 that belongs to this game under **Closes with the card**. If a guest closes any ticked program that has a window,
 the game ends: BayLauncher closes the rest and the cards come back. That way nobody can close a connector and
 carry on with half a game.
+
+![The card builder, step 4 of 5. (1) A ticked program closes with the card. (2) Add name adds a program that is not listed, by the name typed in the box beside it. (3) Learn by opening this card finds the programs the game starts by itself.](img/builder-4-closing.png)
+
+*The card builder, step 4 of 5. (1) A ticked program closes with the card. (2) Add name adds a program that is not listed, by the name typed in the box beside it. (3) Learn by opening this card finds the programs the game starts by itself.*
 
 After **Watch me start it**, the list is already filled with what was still running, each with a few words about
 what was seen (its window title, or "works in the background"). Helpers, game stores and programs Windows started
@@ -208,6 +238,10 @@ The last page says in plain words what the card does: what opens when a guest ta
 makes; and what closes when the game ends. **Try this card...** starts the real programs exactly as a guest's tap
 would. Check a normal quit, the back-to-games button, and a second start. For E6, a sport's **Exit Game** must
 leave its launcher menu open; ending the session closes the sport before the launcher.
+
+![The card builder, step 5 of 5. (1) Try this card starts the real programs and makes the clicks, as a guest's tap would. (2) Save card keeps the card. (3) Cancel leaves your saved cards as they were.](img/builder-5-try.png)
+
+*The card builder, step 5 of 5. (1) Try this card starts the real programs and makes the clicks, as a guest's tap would. (2) Save card keeps the card. (3) Cancel leaves your saved cards as they were.*
 
 A window appearing does not prove the game is connected or ready to play. Check that in the game yourself,
 and read any problem reported by the test. Finish the test and close its game before saving. **Save card** applies
@@ -460,4 +494,4 @@ the game before saving or making more card changes.
   utilities off the list, and do not click again while **Opening ...** is showing.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.

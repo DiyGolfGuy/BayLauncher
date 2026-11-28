@@ -19,6 +19,14 @@ chosen, so no guest can set one.
 7. **Start the bay into the cards:** how to turn it on for the bay's Windows account.
 8. **All set.**
 
+![The setup's staff PIN page. (1) Type the PIN on the number pad or the keyboard. (2) OK; then type the same PIN once more and press OK again. (3) Next goes on once the PIN is saved.](img/setup-pin.png)
+
+*The setup's staff PIN page. (1) Type the PIN on the number pad or the keyboard. (2) OK; then type the same PIN once more and press OK again. (3) Next goes on once the PIN is saved.*
+
+![The setup's first game card page. (1) Watch me start my game: the easiest way, for any launch monitor and any game. (2) The ready-made setups for GSPro with ProTee AutoStart and TruGolf Multisport, then Another program and Skip. (3) Next.](img/setup-first-card.png)
+
+*The setup's first game card page. (1) Watch me start my game: the easiest way, for any launch monitor and any game. (2) The ready-made setups for GSPro with ProTee AutoStart and TruGolf Multisport, then Another program and Skip. (3) Next.*
+
 Run it again any time: Settings > Tools > **Run the first-time setup again**.
 
 The optional help buttons explain the steps without changing your PIN, card or Windows account. When setup is
@@ -26,4 +34,4 @@ finished, start with a simple working card; use Settings > Cards to add pictures
 optional extra apps and a different layout.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.
