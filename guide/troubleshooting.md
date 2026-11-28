@@ -2,10 +2,13 @@
 
 # Troubleshooting
 
-**Windows will not run the setup**
+**Windows will not run the setup, or blocks BayLauncher**
 - "Windows protected your PC": choose **More info** > **Run anyway** (only for the file from the official link).
-- Blocked with no Run anyway: Windows 11's Smart App Control is on. Contact BA Custom Products through
-  bacustomproducts.com and we will walk you through it.
+- A message that names Smart App Control, with no Run anyway: that Windows 11 protection is on, and it does not run
+  unsigned programs it does not know. It cannot allow a single program. [Installing](installing.md) has the steps
+  and what to know first, under **If Windows warns about the setup or blocks it**.
+- The browser will not keep the download, or an antivirus program removes it: see the same section. It also shows
+  how to check that your file is the one BA Custom Products published.
 
 **A card does not open, or shows a problem after a while**
 - Open Settings > Cards and check each open step's program (**...**) and **Wait for**. A wrong Wait for makes the card
@@ -55,4 +58,4 @@
   record what BayLauncher did, never the PIN.
 
 ---
-BayLauncher owner guide, version 2026-11-16 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.

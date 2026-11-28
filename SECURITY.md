@@ -7,7 +7,8 @@ contact BA Custom Products through [bacustomproducts.com](https://www.bacustompr
 happened and on which version. Please contact us before posting details publicly, so a fix can go out first.
 
 Only download BayLauncher from the link on bacustomproducts.com or from this page. Each release lists the setup
-file's SHA-256 checksum so you can check the file is the one BA Custom Products published.
+file's SHA-256 checksum so you can check the file is the one BA Custom Products published;
+[Installing](guide/installing.md) shows how.
 
 ---
-BayLauncher owner guide, version 2026-11-16 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.

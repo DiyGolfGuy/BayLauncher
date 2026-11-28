@@ -2,7 +2,7 @@
 
 This one file holds everything about BayLauncher, the free game-card launcher for golf-simulator PCs by BA Custom
 Products: instructions for an AI assistant, short answers to common questions, and the complete owner guide.
-It is made from the owner guide, version 2026-11-16 (BayLauncher 1.0.8).
+It is made from the owner guide, version 2026-11-27 (BayLauncher 1.0.8).
 
 ## For people: how to ask an AI about BayLauncher
 
@@ -50,6 +50,9 @@ a Windows 11 PC. Many of them are not computer people. Follow these rules.
 - Before long instructions, find out what you need: which launch monitor software and which game they use, whether
   the PC starts straight into the cards or BayLauncher runs in a window, and what they see on the screen now.
 - Keep it short and plain. No registry edits, no PowerShell, no Task Manager tricks beyond the ones in the guide.
+- If Windows warns about the setup or blocks it, give only the steps in the chapter "Installing". Never suggest
+  turning off Microsoft Defender or another antivirus, and never a registry edit. Turning Smart App Control off is
+  the owner's own choice: say what the guide says about it, and do not push either way.
 - If someone is locked out or sees a black screen, give the ways back to the desktop first ("How to get out" in the
   guide), before anything else.
 
@@ -130,6 +133,13 @@ then Start > BayLauncher > **Reset the staff PIN**.
 closes Windows programs, so anything you can start by hand can go on a card. It has not been tested with every
 product: make the card, then use **Try this card**.
 
+**Windows warns about the setup, or will not run it. What do I do?** BayLauncher is not digitally signed yet, so
+Windows does not know the file. If it says "Windows protected your PC", choose **More info** > **Run anyway**, only
+for the file from the official link. If the message names Smart App Control and has no Run anyway, that Windows 11
+protection is on: it does not run unsigned programs it does not know and cannot allow a single program, so
+BayLauncher runs on that PC only if the owner chooses to turn Smart App Control off. The chapter "Installing" has the
+steps and what to know first, and shows how to check the download against its published SHA-256 checksum.
+
 **Is it free? What is the catch?** The Free edition is free and shows the BA Custom Products background on every
 screen. A paid Unlock for your own backgrounds is planned and not available yet.
 
@@ -147,7 +157,7 @@ bay, **Import settings and pictures...** on the second. Check each card's progra
 
 # The complete BayLauncher owner guide
 
-Version 2026-11-16 (BayLauncher 1.0.8). 16 chapters follow, in the order of the printed guide.
+Version 2026-11-27 (BayLauncher 1.0.8). 16 chapters follow, in the order of the printed guide.
 
 ## Chapter: BayLauncher
 
@@ -170,6 +180,10 @@ normal Windows desktop with a PIN.
 **[Download BayLauncher (free)](https://github.com/DiyGolfGuy/BayLauncher/releases/latest/download/BayLauncher-Setup.exe)**,
 always the newest version. The [Releases page](https://github.com/DiyGolfGuy/BayLauncher/releases) lists each version
 with its SHA-256 checksum. Then see [Installing](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/installing.md) and [First-time setup](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/first-time-setup.md).
+
+**Before you download:** BayLauncher is not digitally signed yet, so Windows does not know the file. It may warn you
+about the download, and a Windows 11 PC with Smart App Control turned on will block it. [Installing](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/installing.md)
+shows what you may see, what to do, and how to check that your file is the one BA Custom Products published.
 
 ### How to get out (keep this handy)
 BayLauncher never locks you out. Any of these gets you back to the normal Windows desktop:
@@ -279,11 +293,10 @@ endorsed by or sponsored by them. It only starts and closes the programs you set
 1. Download the setup only from the link on bacustomproducts.com or the BayLauncher page on GitHub. The download
    link gives `BayLauncher-Setup.exe`; the Releases page also lists it as `BayLauncher-Setup-<version>.exe` (the same
    file). The page lists the file's SHA-256 checksum, so anyone who wants to can check the file is the one BA Custom
-   Products published.
-2. Run it. The setup is not digitally signed yet, so Windows may say "Windows protected your PC". Choose
-   **More info** > **Run anyway**, only for the file from the official link. On Windows 11 with Smart App Control
-   turned on, Windows may block the setup completely: contact BA Custom Products through bacustomproducts.com and we
-   will walk you through it.
+   Products published (see **Check your download** below).
+2. Run it. The setup is not digitally signed yet, so Windows may warn you or block it. If it says "Windows
+   protected your PC", choose **More info** > **Run anyway**, only for the file from the official link. Everything
+   else you may see is under **If Windows warns about the setup or blocks it** below.
 3. Approve the Windows prompt. Installing needs an administrator account; day to day, nothing runs as administrator.
 4. The setup explains what BayLauncher does, shows the ways back to the desktop, asks you to accept the license
    agreement, and asks where to install (keep the folder it suggests).
@@ -295,6 +308,56 @@ endorsed by or sponsored by them. It only starts and closes the programs you set
   and an entry in Settings > Apps > Installed apps.
 - Nothing starts by itself and no Windows account is changed. The cards only take over an account after you choose
   **Turn on BayLauncher for this account** (see [Turning BayLauncher on and off for an account](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/turn-on-and-off.md)).
+
+### If Windows warns about the setup or blocks it
+BayLauncher's setup and programs are not digitally signed yet. A signature is a paid certificate that tells Windows
+who made a file. Without one, Windows shows the publisher as unknown and is careful with any file it has not seen
+often, whoever made it. That is why a warning can come back with each new version. The setup file itself names
+BA Custom Products LLC (right-click it > **Properties** > **Details**), and every release lists the file's SHA-256
+checksum.
+
+You may meet one of these:
+
+- **The browser holds the download back** (a note such as "isn't commonly downloaded"). Open the browser's downloads
+  list and choose to keep the file. In Microsoft Edge: the three dots next to the file > **Keep**, then
+  **Show more** > **Keep anyway**. The words differ a little between browsers and versions.
+- **"Windows protected your PC"** (a blue window when you run the setup). Choose **More info**, then **Run anyway**.
+  Do this only for the file from the official link.
+- **A message that names Smart App Control, with no Run anyway.** Smart App Control is a Windows 11 protection that
+  is turned on mostly on newer PCs. While it is on, Windows does not run a program that is unsigned and that
+  Microsoft's service does not yet know, and Windows has no way to allow just one program. It checks every program
+  as it starts, so it can block the setup and BayLauncher itself. On such a PC BayLauncher runs only if you choose to
+  turn Smart App Control off:
+  1. Open Start, type **Smart App Control** and open it (or Settings > Privacy & security > Windows Security >
+     App & browser control > **Smart App Control settings**).
+  2. Choose **Off** and confirm.
+  3. Run the setup again.
+
+  Know this before you choose. It is your PC and your decision:
+  - Off means off for every program on that PC, not only for BayLauncher.
+  - Windows' antivirus (Microsoft Defender) and the "Windows protected your PC" check are separate and stay on.
+  - Microsoft says recent Windows 11 updates let you turn Smart App Control back on in the same place. On a PC
+    without those updates it stays off until Windows is reset. Read what that screen says on your PC.
+  - If you would rather keep it on, do not install BayLauncher on that PC, or ask us first through
+    bacustomproducts.com.
+- **Another antivirus program blocks or removes the file.** Check your download (below), then tell us through
+  bacustomproducts.com which antivirus it was and what it said, so we can report the false alarm to its maker.
+
+The Smart App Control part is how Microsoft describes that feature and what customers have told us; the PC
+BayLauncher is tested on has Smart App Control off.
+
+### Check your download
+Anyone can check that a file is the one BA Custom Products published:
+1. Right-click the Start button and choose **Terminal** (on some PCs: **Windows PowerShell**).
+2. Type `Get-FileHash` and a space, drag the downloaded file onto that window, and press Enter.
+3. Compare the long code under **Hash** with the SHA-256 on the
+   [Releases page](https://github.com/DiyGolfGuy/BayLauncher/releases) for that version. Capital and small letters
+   do not matter.
+
+If the two are the same, your file is the published one. If they differ, do not run it; download it again from the
+official link.
+
+From version 1.0.8 on, each setup has also been scanned with Microsoft Defender with nothing found.
 
 ### If the setup warns you
 The setup checks the PC first. It stops on 32-bit Windows, and it warns (you can still choose to install) on an ARM
@@ -998,10 +1061,13 @@ be chosen again with **...**. Screens are matched by Windows' screen names, so c
 
 ## Chapter: Troubleshooting
 
-**Windows will not run the setup**
+**Windows will not run the setup, or blocks BayLauncher**
 - "Windows protected your PC": choose **More info** > **Run anyway** (only for the file from the official link).
-- Blocked with no Run anyway: Windows 11's Smart App Control is on. Contact BA Custom Products through
-  bacustomproducts.com and we will walk you through it.
+- A message that names Smart App Control, with no Run anyway: that Windows 11 protection is on, and it does not run
+  unsigned programs it does not know. It cannot allow a single program. [Installing](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/installing.md) has the steps
+  and what to know first, under **If Windows warns about the setup or blocks it**.
+- The browser will not keep the download, or an antivirus program removes it: see the same section. It also shows
+  how to check that your file is the one BA Custom Products published.
 
 **A card does not open, or shows a problem after a while**
 - Open Settings > Cards and check each open step's program (**...**) and **Wait for**. A wrong Wait for makes the card
@@ -1113,7 +1179,8 @@ contact BA Custom Products through [bacustomproducts.com](https://www.bacustompr
 happened and on which version. Please contact us before posting details publicly, so a fix can go out first.
 
 Only download BayLauncher from the link on bacustomproducts.com or from this page. Each release lists the setup
-file's SHA-256 checksum so you can check the file is the one BA Custom Products published.
+file's SHA-256 checksum so you can check the file is the one BA Custom Products published;
+[Installing](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/installing.md) shows how.
 
 ---
-BayLauncher owner guide for AI assistants, version 2026-11-16 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide for AI assistants, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.

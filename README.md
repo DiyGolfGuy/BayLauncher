@@ -20,6 +20,10 @@ normal Windows desktop with a PIN.
 always the newest version. The [Releases page](https://github.com/DiyGolfGuy/BayLauncher/releases) lists each version
 with its SHA-256 checksum. Then see [Installing](guide/installing.md) and [First-time setup](guide/first-time-setup.md).
 
+**Before you download:** BayLauncher is not digitally signed yet, so Windows does not know the file. It may warn you
+about the download, and a Windows 11 PC with Smart App Control turned on will block it. [Installing](guide/installing.md)
+shows what you may see, what to do, and how to check that your file is the one BA Custom Products published.
+
 ## How to get out (keep this handy)
 BayLauncher never locks you out. Any of these gets you back to the normal Windows desktop:
 1. **Staff PIN:** press the lock button in the top-right corner of the cards, enter your PIN, choose **Desktop**.
@@ -122,4 +126,4 @@ GSPro, TruGolf, E6, ProTee and ProTee Labs are trademarks of their owners. BayLa
 endorsed by or sponsored by them. It only starts and closes the programs you set up; it does not change them.
 
 ---
-BayLauncher owner guide, version 2026-11-16 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.8). © 2026 BA Custom Products LLC.
