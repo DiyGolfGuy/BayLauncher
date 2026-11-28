@@ -142,7 +142,8 @@ steps and what to know first, and shows how to check the download against its pu
 
 **Is it free? What is the catch?** The Free edition is free and shows the BA Custom Products background on every
 screen. A paid Unlock for your own backgrounds is planned and not available yet. Someone who wants to support it
-can buy a BA control box: https://www.bacustomproducts.com/control-boxes.
+can buy Bruce a coffee at https://www.bacustomproducts.com/coffee (a voluntary thank-you to BA Custom Products LLC:
+not a donation, and it unlocks nothing) or buy a BA control box: https://www.bacustomproducts.com/control-boxes.
 
 **What does it change on my PC?** See the chapter "Privacy and safety". In short: it installs into Program Files,
 keeps its settings in `C:\ProgramData\BayLauncher`, and only when you choose "Turn on BayLauncher for this account"
@@ -234,10 +235,14 @@ backgrounds and sponsor pictures, is planned for later. It is not available yet.
 
 ### Support BayLauncher
 BayLauncher is free. It is made by BA Custom Products, a small shop that makes control boxes for golf simulators.
-If you like BayLauncher, please consider buying a
-[BA control box](https://www.bacustomproducts.com/control-boxes): that is what supports free software like this.
-A control box button can also be your one-button "End this game?" in BayLauncher. Telling another simulator owner
-about BayLauncher helps too.
+If you like BayLauncher, there are two ways to say thanks:
+- **[Buy Bruce a coffee](https://www.bacustomproducts.com/coffee).** A voluntary thank-you paid to BA Custom
+  Products LLC, a business. It is not a donation and not tax-deductible. It buys nothing and unlocks nothing:
+  BayLauncher stays free with every feature, and this is not the planned Unlock.
+- **Buy a [BA control box](https://www.bacustomproducts.com/control-boxes).** That supports free software like
+  this too, and a control box button can be your one-button "End this game?" in BayLauncher.
+
+Telling another simulator owner about BayLauncher helps too.
 
 ### Safe by design
 - It blocks no keys and sets no Windows policies. When BayLauncher is not running, the PC is a normal PC.
