@@ -53,4 +53,4 @@ privacy behavior. This is separate from the local launcher settings. A future op
 network and privacy explanation before release.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.

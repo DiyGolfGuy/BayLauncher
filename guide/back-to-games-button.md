@@ -20,4 +20,4 @@ key).
 - No answer: the question closes by itself after a few seconds (Settings > General) and the game keeps running.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.

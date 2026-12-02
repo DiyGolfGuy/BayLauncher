@@ -2,7 +2,7 @@
 
 This one file holds everything about BayLauncher, the free game-card launcher for golf-simulator PCs by BA Custom
 Products: instructions for an AI assistant, short answers to common questions, and the complete owner guide.
-It is made from the owner guide, version 2026-11-27 (BayLauncher 1.0.9).
+It is made from the owner guide, version 2026-12-02 (BayLauncher 1.0.10).
 
 ## For people: how to ask an AI about BayLauncher
 
@@ -134,7 +134,16 @@ then Start > BayLauncher > **Reset the staff PIN**.
 
 **Does it work with my launch monitor or my game?** BayLauncher does not talk to a launch monitor. It starts and
 closes Windows programs, so anything you can start by hand can go on a card. It has not been tested with every
-product: make the card, then use **Try this card**.
+product: make the card, then use **Try this card**. A start-up check can wait until the launch monitor's window says it
+is connected (next answer).
+
+**Can the card wait until my launch monitor is connected before it clicks anything?** Yes. On the card's clicks page,
+under **Wait for the launch monitor**, choose yours after **I have...** (ProTee VX, Rapsodo MLM2PRO, Garmin R10,
+FlightScope, Foresight / Bushnell, Uneekor, Square, SkyTrak and other Open API monitors through GSPro) and **Add this
+check**, or **Set up a check...** for any program. The check reads the words in that program's window; it does not
+talk to the launch monitor. If the window never says it is ready, BayLauncher closes the card's programs and starts
+the card again once, then stops and leaves the programs open (staff can change both). Words marked as not tried on
+a bay come from the makers' documents: compare them with **Read this window now** in the check.
 
 **Windows warns about the setup, or will not run it. What do I do?** BayLauncher is not digitally signed yet, so
 Windows does not know the file. If it says "Windows protected your PC", choose **More info** > **Run anyway**, only
@@ -164,7 +173,7 @@ bay, **Import settings and pictures...** on the second. Check each card's progra
 
 # The complete BayLauncher owner guide
 
-Version 2026-11-27 (BayLauncher 1.0.9). 16 chapters follow, in the order of the printed guide.
+Version 2026-12-02 (BayLauncher 1.0.10). 16 chapters follow, in the order of the printed guide.
 
 ## Chapter: BayLauncher
 
@@ -576,6 +585,10 @@ later, use **Teach this click again...** or **Add a click...** (below).
   this starts at one second; for the others it is the time you took when recording.
 - It **moves the mouse to the spot and lets it settle** there (one second), checks once more that nothing
   changed, and clicks. A button that has only just appeared does not always take a click at once.
+- If you clicked a standard Windows button while recording (such as **Play!** on GSPro's Configuration window),
+  BayLauncher keeps the button's name and, when the card starts, asks Windows where that button is and clicks its
+  middle, whatever the screen's scaling, as VX Smart Start-up does. The words, picture or spot are the backup. The
+  click's box says so.
 - It clicks only inside the program the click was recorded in. If another window is over the spot, it asks the game
   to come to the front and waits. If someone moves the mouse, it waits and tries again. It does not block the
   mouse or the keyboard. The mouse glides to the spot and the button is held down briefly, the way a hand clicks.
@@ -596,10 +609,28 @@ later, use **Teach this click again...** or **Add a click...** (below).
 - **Give up after:** how many more seconds a click holds out for its window and its screen. For a click that waits
   for words this starts at a minute and a half or more, so a slow day or a slow update fits in.
 
+**More about this click's words** (under each click) holds three choices for games whose screens change:
+**Other words that count as this button** (one per line, for a button whose words differ between versions of the
+game, such as PRACTICE RANGE and GSPRO PRACTICE); **If the words show more than once**, click the one nearest where
+you clicked, or **the lowest one** (GSPro's PRACTICE tile is the lowest PRACTICE on its menu); and **Skip this click
+when the window already says all of these** (newer GSPro opens straight to its menu, so its Play! click is skipped
+when the window says PRACTICE and CHALLENGES).
+
+**Ready-made clicks.** For GSPro, **Ready-made clicks** on this page fills in the clicks without recording:
+**GSPro: to the practice range** (Play! if GSPro shows its Configuration window, then PRACTICE, then the practice
+range tile) or **GSPro: stop at the main menu**. They follow the rules BA's VX Smart Start-up uses for GSPro's
+screens, older ones and the November 2026 menu, and wait for each screen's words like a recorded click (on a PC whose Windows cannot read text they stop instead
+of clicking blind). They replace
+the card's clicks and keep its checks (a launch monitor check goes after Play!). They were not yet tried inside
+BayLauncher: use **Try this card**, and **Teach this click again...** on any click that misses. A card that starts
+ProTee AutoStart does not need them: AutoStart makes these clicks itself.
+
 **Teach this click again...** redoes one click: get the game to that click's screen, click the spot once and press
 **Use this click** on the small bar. The click keeps its place in the list and its times, and takes the new spot and
 the new screen's words. **Add a click...** does the same for a new click at the end. **Remove this click** takes one
 out.
+
+(Picture in the guide: Lower on the same page. (1) Teach this click again redoes one click. (2) Add a click puts a new click at the end. (3) Wait for the launch monitor: choose yours after I have, then Add this check.)
 
 **Notices to click away.** Some programs now and then show a notice before their usual screen: an update prompt, a
 sign-in reminder, a "what's new" box. Those cannot be recorded in order, because they do not come every time. Type
@@ -608,7 +639,23 @@ this card's clicks wait, BayLauncher clicks those words whenever one of the card
 on waiting for the next click's screen. Windows' own "Do you want to allow changes?" prompts cannot be clicked by
 any program.
 
-(Picture in the guide: The lower part of the same page. (1) Teach this click again redoes one click. (2) Add a click puts a new click at the end. (3) Notices to click away: the words on the buttons of notices that come now and then, one per line.)
+(Picture in the guide: Further down. (1) Set up a check for any program. (2) Ready-made clicks for GSPro. (3) Notices to click away: the words on the buttons of notices that come now and then, one per line.)
+
+**Buttons that start an update.** List those words in the box below the notices (for example **Download Update**).
+They are clicked the same way, and then the step that was waiting gets more time, twelve minutes to start (change
+it there), so a slow update does not end the start, as VX Smart Start-up waits an update out. If Windows then asks
+"Do you want to allow this app to make changes?", someone has to choose Yes on the bay: no program can.
+
+**When the start-up clicks are done.** Tick **Bring the game to the front** and **Park the mouse pointer** to finish
+the way VX Smart Start-up does: the program of the last click comes to the front and the pointer goes to its
+bottom-right corner, out of the way. **Click the middle of the game window** makes sure the game has the keyboard
+(Windows does not always let a program be brought forward); use it only where the middle is safe to click, such as
+GSPro's range, where VX does the same. **Then press a key** presses one key you choose, held for a moment as a hand
+does, and only when the game has the keyboard; in GSPro, **A** puts the aim back after a click on the range. Nothing
+records or watches the keyboard. The finish only follows when every click was made.
+
+(Picture in the guide: The bottom of the page. (1) Buttons that start an update, one per line, with the minutes an update may take below. (2) The finish: bring the game to the front, click its middle, park the pointer. (3) A key to press at the end, such as A in GSPro.)
+
 
 **When a click cannot be made.** The clicks stop there and the programs stay open, so guests or staff carry on
 with the mouse. The strip says so, and the log says which click, why, what words BayLauncher read on the screen
@@ -623,6 +670,51 @@ button's words have moved (another shape of screen), the click moves with them. 
 program that runs as administrator cannot be clicked. Reading words needs a text-reading language in Windows (an
 English Windows has one); without it, clicks check the picture instead and the log says so once. Always use **Try
 this card** after recording.
+
+**Wait for the launch monitor (checks).** A click that comes before the launch monitor is connected leaves guests on
+the range with nothing reading their shots. A **check** is a step that makes no click: it reads one window, for
+example your launch monitor's software or its connector, and the steps after it wait until that window says the
+words you choose. BA's VX Smart Start-up waits this way for the ProTee United VX window to say Connected before its
+first click in GSPro.
+
+- **I have...** In the **Wait for the launch monitor** box, pick your launch monitor and choose **Add this check**.
+  The check goes before the first click (for ProTee: after Play! and before the first click in GSPro's menu). Each
+  ready-made choice says where its words come from. Words that were not tried on a bay are marked so: try the card,
+  and compare them with your PC as below.
+- **Set up a check...** works for any program. Choose the program (or **Pick an open window...**), and type:
+  **Go on when it says** (one or more words, any one of them is enough, such as Connected or Ready for shot),
+  **Keep waiting while it says** (such as Waiting for LM to connect), **Give up at once if it says** (such as
+  Connection failed), and **Never read these** (text always on the window that would fool it, such as a button
+  called Ready for Shot (Wake)). **Read this window now** reads the window as it is and lists the words BayLauncher can read
+  there, and says whether the check would go on, keep waiting or give up. Open the program and get it to the
+  screen that means ready first.
+- **How it reads.** It asks Windows for the window's own labels first, so the window may sit behind the game; it
+  never clicks that window and never brings it forward. If the program draws its own text, it reads the screen
+  instead, and only where that window itself shows (another window on top cannot pass for it). A status that is
+  only a coloured light or a picture cannot be read: use a word.
+- **Checks and balances.** A ready word never counts with not, no or never up to two words before it (Not
+  connected, No LM connected), with dis or un split off in front (Dis connected), or with no, false or none right
+  after it (Connected: No). A
+  keep-waiting word wins over a ready word, and a give-up word wins over both. Very long texts (a log) never count.
+  The check must read the same answer several times in a row (two to start, about one read a second), so a
+  flicker never counts. Its time (two minutes to start) counts from when its window shows, so a slow start does
+  not use it up. Notices you listed under **Notices to click away** are still clicked while a check waits.
+  On the screen, a word with one letter misread (Connectcd) still counts in long words, but connect, connecting
+  and disconnected never pass for connected. With **next-to** words (the ready-made ProTee and Open API checks
+  use Launch Advanced and Clear Settings), a word read off the screen only counts on the same row as them, as in VX.
+  A program that draws its own text can only be read where it shows: if the game covers it, tick **Bring its window
+  forward to read it** (the ProTee Labs check does this); the next click brings the game back.
+- **If it never says so.** BayLauncher closes the card's programs and **starts the card again** from the top (once
+  to start; up to three times, counted for the whole card start, all checks together), as VX Smart Start-up does. If it still does not, what you choose happens: **stop and
+  leave the programs open** (recommended, so guests carry on by hand), **make the next clicks anyway**, or **close
+  everything and show the cards**. Restarts count only for that one start, so a bay never goes round in circles,
+  and **Esc** stops a check at any time. The log says what the window said each time it changed, and keeps a
+  picture of it when the check gives up.
+- **Earlier / Later** move any click or check up or down the list, so a check can sit before or after any click.
+
+(Picture in the guide: The check editor with the ready-made ProTee check. (1) I have: choosing your launch monitor fills in the words. (2) The program whose window is read. (3) The words that mean ready. (4) The words that mean keep waiting.)
+
+(Picture in the guide: Lower in the check editor. (1) Bring its window forward to read it, for a program that draws its own text. (2) Read this window now: what BayLauncher can read there, and what the check would do. (3) How long it waits once the window shows. (4) How many times the card is started again. (5) What happens if it still does not say so.)
 
 #### Programs to close
 
@@ -943,6 +1035,14 @@ clicks through ProTee Labs and GSPro to the range by itself:
 A working close list looks like: `GSPro, GSPconnect, ProTee Labs, ProTeeAutoStart`. If AutoStart runs as an AutoHotkey
 script, it shows as AutoHotkey (for example `AutoHotkey64`) instead.
 
+**Let AutoStart finish.** From version 2.3.0, AutoStart (VX Smart Start-up) waits for the ProTee United VX window to
+say Connected, and if it does not within two minutes it closes GSPro, the connector and ProTee Labs and starts
+ProTee Labs again. Normally a card program closing ends the card, so on **Programs to open**, under **A program that
+finishes the start by itself**, choose **Yes: ProTeeAutoStart** (the recipe does this for you). While AutoStart is
+still working (at most 30 minutes), a program it closes and opens again does not end the game. Once it has
+finished, closing GSPro ends the game as usual. A card made before this option does not have it: open the card and
+choose it, or untick AutoStart's own "Wait for Connected" on that bay.
+
 ### Check it
 
 Expect **Opening GSPro**, then the GSPro window. Check the ProTee connection and reach the range yourself: a window
@@ -1229,4 +1329,4 @@ file's SHA-256 checksum so you can check the file is the one BA Custom Products 
 [Installing](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/installing.md) shows how.
 
 ---
-BayLauncher owner guide for AI assistants, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.
+BayLauncher owner guide for AI assistants, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.

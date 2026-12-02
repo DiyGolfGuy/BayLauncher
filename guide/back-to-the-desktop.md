@@ -24,4 +24,4 @@ There is always a way back. Keep this page handy for staff.
   one twice. The cards use it within seconds.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.

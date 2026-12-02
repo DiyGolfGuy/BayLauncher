@@ -13,4 +13,4 @@ After importing, check each card's program locations: a program installed in a d
 be chosen again with **...**. Screens are matched by Windows' screen names, so check Settings > Screens too.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.

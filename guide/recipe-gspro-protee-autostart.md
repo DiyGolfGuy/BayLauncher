@@ -30,6 +30,14 @@ clicks through ProTee Labs and GSPro to the range by itself:
 A working close list looks like: `GSPro, GSPconnect, ProTee Labs, ProTeeAutoStart`. If AutoStart runs as an AutoHotkey
 script, it shows as AutoHotkey (for example `AutoHotkey64`) instead.
 
+**Let AutoStart finish.** From version 2.3.0, AutoStart (VX Smart Start-up) waits for the ProTee United VX window to
+say Connected, and if it does not within two minutes it closes GSPro, the connector and ProTee Labs and starts
+ProTee Labs again. Normally a card program closing ends the card, so on **Programs to open**, under **A program that
+finishes the start by itself**, choose **Yes: ProTeeAutoStart** (the recipe does this for you). While AutoStart is
+still working (at most 30 minutes), a program it closes and opens again does not end the game. Once it has
+finished, closing GSPro ends the game as usual. A card made before this option does not have it: open the card and
+choose it, or untick AutoStart's own "Wait for Connected" on that bay.
+
 ## Check it
 
 Expect **Opening GSPro**, then the GSPro window. Check the ProTee connection and reach the range yourself: a window
@@ -40,4 +48,4 @@ leftovers by hand. Leave the card unchanged if a known working bay uses a differ
 programs before changing it.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.

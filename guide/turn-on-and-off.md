@@ -21,4 +21,4 @@ one account at a time. Use the account the bay signs in with.
   normal desktop starts instead, until the next sign-in.
 
 ---
-BayLauncher owner guide, version 2026-11-27 (BayLauncher 1.0.9). © 2026 BA Custom Products LLC.
+BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
