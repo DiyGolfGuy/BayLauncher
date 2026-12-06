@@ -1,4 +1,4 @@
-[BayLauncher](../README.md) > Installing
+[BA BayLauncher](../README.md) > Installing
 
 # Installing
 
@@ -19,7 +19,7 @@
 - The program goes in `C:\Program Files\BA Custom Products\BayLauncher`, with a Start menu folder named BayLauncher
   and an entry in Settings > Apps > Installed apps.
 - Nothing starts by itself and no Windows account is changed. The cards only take over an account after you choose
-  **Turn on BayLauncher for this account** (see [Turning BayLauncher on and off for an account](turn-on-and-off.md)).
+  **Turn on BA BayLauncher for this account** (see [Turning BayLauncher on and off for an account](turn-on-and-off.md)).
 
 ## If Windows warns about the setup or blocks it
 BayLauncher's setup and programs are not digitally signed yet. A signature is a paid certificate that tells Windows
@@ -55,8 +55,7 @@ You may meet one of these:
 - **Another antivirus program blocks or removes the file.** Check your download (below), then tell us through
   bacustomproducts.com which antivirus it was and what it said, so we can report the false alarm to its maker.
 
-The Smart App Control part is how Microsoft describes that feature and what customers have told us; the PC
-BayLauncher is tested on has Smart App Control off.
+The Smart App Control part is how Microsoft describes that feature and what customers have told us.
 
 ## Check your download
 Anyone can check that a file is the one BA Custom Products published:
@@ -77,4 +76,4 @@ PC, Windows Server, Windows older than Windows 10 version 22H2, a main screen sm
 that already starts another kiosk or launcher program instead of the desktop.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

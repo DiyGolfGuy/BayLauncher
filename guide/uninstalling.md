@@ -1,8 +1,8 @@
-[BayLauncher](../README.md) > Uninstalling
+[BA BayLauncher](../README.md) > Uninstalling
 
 # Uninstalling
 
-1. Settings > Apps > Installed apps > BayLauncher > **Uninstall** (or Start > BayLauncher > **Uninstall BayLauncher**).
+1. Settings > Apps > Installed apps > BA BayLauncher > **Uninstall** (or Start > BA BayLauncher > **Uninstall BA BayLauncher**).
 2. Approve the Windows prompt.
 3. BayLauncher closes (in every signed-in account), and the program and its Start menu folder are removed. The
    Windows account you uninstall from starts to the normal desktop again. Any other account that started into the
@@ -13,4 +13,4 @@
    later reinstall.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

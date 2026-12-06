@@ -1,4 +1,4 @@
-[BayLauncher](../README.md) > Troubleshooting
+[BA BayLauncher](../README.md) > Troubleshooting
 
 # Troubleshooting
 
@@ -13,7 +13,8 @@
 **A card does not open, or shows a problem after a while**
 - Open Settings > Cards and check each open step's program (**...**) and **Wait for**. A wrong Wait for makes the card
   wait until its timeout, then try once more, so "Opening ..." can show for about twice the timeout. While it shows,
-  the lock button and the back-to-games button wait too; Ctrl+Alt+Del > Task Manager always works.
+  the lock button and the back-to-games button wait (a press is not saved for later); Ctrl+Alt+Del > Task Manager
+  always works.
 - Start the game once by hand to make sure it works on this PC.
 
 **A game does not close at the end**
@@ -50,7 +51,7 @@
   [Getting back to the Windows desktop](back-to-the-desktop.md).
 
 **Forgot the staff PIN**
-- Get to the desktop with Ctrl+Alt+Del > Task Manager > Run new task > `explorer.exe`, then Start > BayLauncher >
+- Get to the desktop with Ctrl+Alt+Del > Task Manager > Run new task > `explorer.exe`, then Start > BA BayLauncher >
   **Reset the staff PIN**.
 
 **Where are the logs?**
@@ -58,4 +59,4 @@
   record what BayLauncher did, never the PIN.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

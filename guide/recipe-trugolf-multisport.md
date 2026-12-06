@@ -1,4 +1,4 @@
-[BayLauncher](../README.md) > Recipe: TruGolf Multisport
+[BA BayLauncher](../README.md) > Recipe: TruGolf Multisport
 
 # Recipe: TruGolf Multisport
 
@@ -8,12 +8,18 @@ to the launcher's menu, and only closing the launcher should bring the cards bac
 ## The card
 
 1. Settings > Cards > **Add card**. Name it (for example "SPORTS") and choose a picture.
-2. On **Programs to open**, choose the E6 recipe and browse to **E6 Product Launcher**. The open step waits for
-   `E6 Product Launcher`. Start only the launcher here; guests choose their sport from its menu.
-3. On **Programs to close**, tick **Close** for `E6 Product Launcher` and every sport you offer (see below). Tick
-   **Ends game** for **E6 Product Launcher only**. A sport ending must leave the launcher menu running.
-4. Review any programs found by the recipe or **Learn by opening this card...**. Leave the wider **also close any other program** option
-   off while you build and test the named group; it is not needed to close sports that are listed correctly.
+2. On **Programs to open**, open **Ready-made setups**, choose **TruGolf Multisport / E6 Product Launcher**, **Use
+   this setup...** and pick `E6 Product Launcher.exe` (normally in `C:\Program Files\E6 Product Launcher`). The open
+   step waits for `E6 Product Launcher`, up to 120 seconds. Start only the launcher here; guests choose their sport
+   from its menu.
+3. On **Programs to close**, the setup has ticked `E6 Product Launcher` under **Closes with the card** and **Ends the
+   game**, and every sport it found in `C:\Program Files\E6 Product Launcher\Products` and in TruGolf's separately
+   installed games under `C:\Program Files\TruGolf` under **Closes with the card** (its message says how many).
+   Untick a sport you do not offer; add a missing one with **Find programs in a folder...** on its folder (see below).
+   Leave **Ends the game** ticked for **E6 Product Launcher only**. A sport ending must leave the launcher menu
+   running.
+4. Review any other programs with **Learn by opening this card...**. Leave the wider **also close any other program**
+   option off while you build and test the named group; it is not needed to close sports that are listed correctly.
 5. **Review and try it** > **Try this card...**. Test a sport's **Exit Game**, the launcher closing, and the back button
    as described below. Finish the test, then **Save card**.
 6. Check Settings > General > **Seconds a program gets to close before it is forced** is at least `30`. The E6
@@ -45,4 +51,4 @@ starts normally and TruGolf's activation is still intact. A sport returning stra
 it was made an ender, or no explicit launcher ender was set.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

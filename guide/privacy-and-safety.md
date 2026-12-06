@@ -1,4 +1,4 @@
-[BayLauncher](../README.md) > Privacy and safety
+[BA BayLauncher](../README.md) > Privacy and safety
 
 # Privacy and safety
 
@@ -30,11 +30,9 @@
 - The staff PIN is stored only as a salted hash, never as the digits. Logs record each PIN attempt, never the digits.
 - When a start-up click cannot be made, a picture of that program's window as BayLauncher saw it, in the logs folder
   (`click-not-made-...jpg`; the newest ten are kept), so staff can see what went wrong.
-- A Bay ID for this PC (Settings > About and the log): made from the motherboard's and the system disk's serial
-  numbers with a one-way hash. The serial numbers themselves are not stored. It stays on the PC.
 
 ## What it changes in Windows
-- Only when you choose **Turn on BayLauncher for this account**: that one account's sign-in program (its "shell"
+- Only when you choose **Turn on BA BayLauncher for this account**: that one account's sign-in program (its "shell"
   setting) points at BayLauncher, and a **Restore Windows Desktop** shortcut goes on that account's desktop.
   **Restore Windows Desktop** puts it back.
 - A Start menu folder, BayLauncher, and an entry in Settings > Apps > Installed apps.
@@ -49,8 +47,7 @@ control; it does not force-kill every Edge or WebView2 process. Anything already
 is not closed by the "also close any other program" option.
 
 The optional website panel contacts the websites you open and their services, using those sites' own network and
-privacy behavior. This is separate from the local launcher settings. A future optional Unlock would have its own
-network and privacy explanation before release.
+privacy behavior. This is separate from the local launcher settings.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

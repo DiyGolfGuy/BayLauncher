@@ -1,4 +1,4 @@
-[BayLauncher](../README.md) > Cards and Learn
+[BA BayLauncher](../README.md) > Cards and Learn
 
 # Cards and Learn
 
@@ -38,7 +38,9 @@ current setup. Keep it somewhere safe before making several changes. Adding or e
 
 Choose **Add card** to open the guided builder. **Next** moves through its pages, **Back** lets you change an
 earlier answer, and **Cancel** leaves the saved cards alone. **Help with this step** or F1 opens the current step's
-help. **Open the full card help** opens this chapter. Both work without an internet connection.
+help. **Open the full card help** opens this chapter. Both work without an internet connection. **Enter** in a
+one-line box goes to the next page; **Esc**, **Cancel** or the window's X close the builder, and when the card was
+changed it asks "Close without saving?" first.
 
 ### Name and picture
 
@@ -62,16 +64,19 @@ cards cannot run at the same time.
 **Easiest: Watch me start it.** Choose **Watch me start it...** and start the game by hand once, the way you do
 today. BayLauncher's windows step aside and your Windows desktop shows. On a bay that starts into the cards, the
 desktop and taskbar are started for you; they stay open behind the cards until the next sign-out, as after
-**Desktop**. A small bar says **BayLauncher is watching**.
+**Desktop**. A small bar says **BA BayLauncher is watching**.
 
 1. First close your golf programs if any are open, so they can be seen starting.
 2. Start every program the game needs, in your usual order, and click through until guests could start playing.
-3. Press **Ready** on the bar. If a full-screen game hides the bar, press your back-to-games button instead.
+3. Press **Ready: guests could play now** on the bar. If a full-screen game hides the bar, press your back-to-games
+   button instead.
 
 BayLauncher then fills in the card: the programs you started, with their real locations and start-up options; the
 programs still running at the end, as the closing group; and your clicks. Check each page before saving. Only
-programs that start and left mouse clicks inside them are noted. The keyboard is not read, and clicks on the
-desktop or in programs that were already open are not kept. **Cancel** on the bar keeps nothing.
+programs that start and left mouse clicks inside them are noted (a double click is kept as a double click, at most 40
+clicks). The keyboard is not read, and clicks on the desktop or in programs that were already open are not kept.
+**Cancel** on the bar keeps nothing. Then BayLauncher offers to close the programs you started, so the card can be
+tried by itself: choose **Yes**.
 
 What it cannot see: a program that was already open is not seen starting, so close it and watch again. A program
 that runs as administrator cannot be started, clicked or closed by BayLauncher; turn that off in the program's
@@ -94,11 +99,18 @@ Add one program for each thing you start yourself today, in the order you start 
 the **▲** and **▼** arrows. Do not add what a program starts by itself (a connector, the game behind a launcher):
 that is found for you on the closing page.
 
-**Ready-made setups** (folded away at the bottom of the page) fill in one known combination: **GSPro with ProTee
-AutoStart**, **TruGolf Multisport / E6 Product Launcher** or **Other program**, then **Use this setup...** and browse
-to that program on this PC. Setups are starting points: check the program file and the closing programs they
-suggest. A setup cannot know which helpers your particular bay needs. When editing a working card, keep its
-current programs unless you mean to replace the draft's programs and closing choices with a new setup.
+**A program that finishes the start by itself** (a fold-out under the list) is for a program that starts the others
+and closes by itself when it is done, like ProTee AutoStart (VX Smart Start-up). Choose **Yes:** and that program.
+While it works (at most 30 minutes), a program it closes and opens again does not end the game. The GSPro with ProTee
+AutoStart setups (here and in the first-time setup) and **Watch me start it** choose it for you when ProTee AutoStart is
+one of the programs. For every other card leave it at **No**.
+
+**Ready-made setups** (a fold-out under the list) fill in one known combination: **GSPro with ProTee AutoStart**,
+**TruGolf Multisport / E6 Product Launcher** or **Other program (one program file)**, then **Use this setup...** and
+pick that program's file (BayLauncher does not search for it here). Setups are starting points: check the program
+file and the closing programs they suggest. A setup cannot know which helpers your particular bay needs. Using a setup
+replaces the draft's programs, closing and game-ending choices, start-up clicks and checks; the name, picture and other
+settings stay. When editing a working card, keep its current programs unless you mean to replace them.
 
 Each program has **More options: file, start-up options and waiting**. **Start-up options (optional)** are extra
 instructions for the program, such as AutoStart's `/run`; leave them empty unless the program needs them.
@@ -127,7 +139,7 @@ opens ready to play.
 2. Start the game the way you always do, and click through to the screen guests should start on. Click at your
    normal pace: BayLauncher notes where each click lands, and reads the words on the screen you clicked on (the
    button's words, such as PRACTICE RANGE, and a few other words of that screen).
-3. Press **Ready**. This page then lists every click you made inside the game's programs, each with a small
+3. Press **Ready: guests could play now**. This page then lists every click you made inside the game's programs, each with a small
    picture of the spot, a red ring where you clicked and the words it will wait for.
 4. On the last page choose **Try this card...** and watch BayLauncher make the clicks itself.
 
@@ -149,7 +161,8 @@ later, use **Teach this click again...** or **Add a click...** (below).
   picture instead; that is used where there are no words to read.
 - Before that, it waits the short time shown for that click (**Wait before this click**), counted from the click
   before it (for the first click: from the moment its program's window showed). For a click that waits for words
-  this starts at one second; for the others it is the time you took when recording.
+  this starts at one second; for the others it starts from the time you took when recording (half as long again for a
+  click that goes by time alone).
 - It **moves the mouse to the spot and lets it settle** there (one second), checks once more that nothing
   changed, and clicks. A button that has only just appeared does not always take a click at once.
 - If you clicked a standard Windows button while recording (such as **Play!** on GSPro's Configuration window),
@@ -188,25 +201,32 @@ when the window says PRACTICE and CHALLENGES).
 range tile) or **GSPro: stop at the main menu**. They follow the rules BA's VX Smart Start-up uses for GSPro's
 screens, older ones and the November 2026 menu, and wait for each screen's words like a recorded click (on a PC whose Windows cannot read text they stop instead
 of clicking blind). They replace
-the card's clicks and keep its checks (a launch monitor check goes after Play!). They were not yet tried inside
-BayLauncher: use **Try this card**, and **Teach this click again...** on any click that misses. A card that starts
-ProTee AutoStart does not need them: AutoStart makes these clicks itself.
+the card's clicks and keep its checks (a check on GSPro's connector goes after Play!). They have no picture: leave
+them on **Then click as soon as the screen's words show**, because switched to **Then click, without checking the
+screen** the clicks that need the screen's words stop instead of clicking. Use **Try this card** to see them made, and **Teach this click again...** on any click
+that should land elsewhere. A card that starts ProTee AutoStart does not need them: AutoStart makes these clicks
+itself.
 
 **Teach this click again...** redoes one click: get the game to that click's screen, click the spot once and press
-**Use this click** on the small bar. The click keeps its place in the list and its times, and takes the new spot and
-the new screen's words. **Add a click...** does the same for a new click at the end. **Remove this click** takes one
-out.
+**Use this click** on the small bar (it can be pressed once the screen's words are read). The click keeps its place in
+the list, its other words and its skip words, and takes the new spot, picture and screen's words. Its give-up time
+keeps the longer of the two, and **Wait before this click** stays as you set it (a click that waited by time and now
+waits for words drops to one second at most). Unlike Watch me start it, a click in a program that was already open counts
+here. **Add a click...** does the same for a new click at the end. **Remove this click** takes one out.
 
 ![Lower on the same page. (1) Teach this click again redoes one click. (2) Add a click puts a new click at the end. (3) Wait for the launch monitor: choose yours after I have, then Add this check.](img/builder-3-clicks-more.png)
 
 *Lower on the same page. (1) Teach this click again redoes one click. (2) Add a click puts a new click at the end. (3) Wait for the launch monitor: choose yours after I have, then Add this check.*
 
+The boxes below (notices, update buttons and the finish) show once the card has at least one click or check.
+
 **Notices to click away.** Some programs now and then show a notice before their usual screen: an update prompt, a
 sign-in reminder, a "what's new" box. Those cannot be recorded in order, because they do not come every time. Type
 the words on the button that closes the notice, one per line (for example **Download Update** or **Skip**). While
 this card's clicks wait, BayLauncher clicks those words whenever one of the card's programs shows them, then goes
-on waiting for the next click's screen. Windows' own "Do you want to allow changes?" prompts cannot be clicked by
-any program.
+on waiting for the next click's screen (the same notice not again within 8 seconds, at most 6 notices for each
+group of clicks). Notices are found by their words, so they need the text reader built into Windows. Windows' own "Do
+you want to allow changes?" prompts cannot be clicked by any program.
 
 ![Further down. (1) Set up a check for any program. (2) Ready-made clicks for GSPro. (3) Notices to click away: the words on the buttons of notices that come now and then, one per line.](img/builder-3-checks.png)
 
@@ -217,7 +237,8 @@ They are clicked the same way, and then the step that was waiting gets more time
 it there), so a slow update does not end the start, as VX Smart Start-up waits an update out. If Windows then asks
 "Do you want to allow this app to make changes?", someone has to choose Yes on the bay: no program can.
 
-**When the start-up clicks are done.** Tick **Bring the game to the front** and **Park the mouse pointer** to finish
+**When the start-up clicks are done.** Tick **Bring the game (the program of the last click) to the front** and **Park
+the mouse pointer in the game window's bottom-right corner, out of the way** to finish
 the way VX Smart Start-up does: the program of the last click comes to the front and the pointer goes to its
 bottom-right corner, out of the way. **Click the middle of the game window** makes sure the game has the keyboard
 (Windows does not always let a program be brought forward); use it only where the middle is safe to click, such as
@@ -232,14 +253,16 @@ records or watches the keyboard. The finish only follows when every click was ma
 
 **When a click cannot be made.** The clicks stop there and the programs stay open, so guests or staff carry on
 with the mouse. The strip says so, and the log says which click, why, what words BayLauncher read on the screen
-instead, and where it kept a picture of what it saw (`click-not-made-...jpg` in the logs folder). In practice this
+instead, and where it kept a picture of what it saw (`click-not-made-...jpg` in the logs folder; the newest ten are
+kept, and a check that gives up keeps one the same way). In practice this
 happens after a game update changed a screen or added a notice: look at the picture, then use **Teach this click
 again...** on that click, or add the notice's button words under **Notices to click away**.
 
 **What a click remembers, and its limits.** A click is a place inside its program's window, not a place on the
 screen, so it follows the window to another position, another screen or another window size. The words and the
 picture it checks follow the window's size too, so a card recorded at one resolution also works at another. If a
-button's words have moved (another shape of screen), the click moves with them. Left clicks only, no typing. A
+button's words have moved (another shape of screen), the click moves with them. Left clicks only (single or double),
+no typing. A
 program that runs as administrator cannot be clicked. Reading words needs a text-reading language in Windows (an
 English Windows has one); without it, clicks check the picture instead and the log says so once. Always use **Try
 this card** after recording.
@@ -251,18 +274,22 @@ words you choose. BA's VX Smart Start-up waits this way for the ProTee United VX
 first click in GSPro.
 
 - **I have...** In the **Wait for the launch monitor** box, pick your launch monitor and choose **Add this check**.
-  The check goes before the first click (for ProTee: after Play! and before the first click in GSPro's menu). Each
-  ready-made choice says where its words come from. Words that were not tried on a bay are marked so: try the card,
-  and compare them with your PC as below.
+  The check goes before the first click (a check on GSPro's connector window, as for ProTee, Rapsodo, Garmin and
+  the others: after Play! and before the first click in GSPro's menu). Each
+  ready-made choice says where its words come from, and every word can be changed: **Read this window now** (below)
+  shows what BayLauncher reads in that window on your PC.
 - **Set up a check...** works for any program. Choose the program (or **Pick an open window...**), and type:
   **Go on when it says** (one or more words, any one of them is enough, such as Connected or Ready for shot),
   **Keep waiting while it says** (such as Waiting for LM to connect), **Give up at once if it says** (such as
-  Connection failed), and **Never read these** (text always on the window that would fool it, such as a button
+  Connection failed; like a ready word, it must be read the same number of times in a row, about two seconds), and
+  **Never read these** (text always on the window that would fool it, such as a button
   called Ready for Shot (Wake)). **Read this window now** reads the window as it is and lists the words BayLauncher can read
   there, and says whether the check would go on, keep waiting or give up. Open the program and get it to the
   screen that means ready first.
 - **How it reads.** It asks Windows for the window's own labels first, so the window may sit behind the game; it
-  never clicks that window and never brings it forward. If the program draws its own text, it reads the screen
+  never clicks that window, and brings it forward only when **Bring its window forward to read it** is ticked (below).
+  It reads at most three windows of that program whose title has the title words, also a copy of the program that
+  was open before the card started. If the program draws its own text, it reads the screen
   instead, and only where that window itself shows (another window on top cannot pass for it). A status that is
   only a coloured light or a picture cannot be read: use a word.
 - **Checks and balances.** A ready word never counts with not, no or never up to two words before it (Not
@@ -271,12 +298,15 @@ first click in GSPro.
   keep-waiting word wins over a ready word, and a give-up word wins over both. Very long texts (a log) never count.
   The check must read the same answer several times in a row (two to start, about one read a second), so a
   flicker never counts. Its time (two minutes to start) counts from when its window shows, so a slow start does
-  not use it up. Notices you listed under **Notices to click away** are still clicked while a check waits.
+  not use it up; if the window never shows, from the start of the check. Notices you listed under **Notices to click
+  away** are still clicked while a check waits, and a notice clicked starts the check's time again (an update button
+  adds its minutes).
   On the screen, a word with one letter misread (Connectcd) still counts in long words, but connect, connecting
   and disconnected never pass for connected. With **next-to** words (the ready-made ProTee and Open API checks
   use Launch Advanced and Clear Settings), a word read off the screen only counts on the same row as them, as in VX.
   A program that draws its own text can only be read where it shows: if the game covers it, tick **Bring its window
-  forward to read it** (the ProTee Labs check does this); the next click brings the game back.
+  forward to read it** (the ProTee Labs check does this); when the check ends, the window that was in front before (the
+  game) is put back in front.
 - **If it never says so.** BayLauncher closes the card's programs and **starts the card again** from the top (once
   to start; up to three times, counted for the whole card start, all checks together), as VX Smart Start-up does. If it still does not, what you choose happens: **stop and
   leave the programs open** (recommended, so guests carry on by hand), **make the next clicks anyway**, or **close
@@ -310,8 +340,9 @@ by itself in the meantime are listed unticked.
 
 **Add a program that is not listed:** type its name as Task Manager shows it (without `.exe`) and choose **Add
 name**, or **Browse...** to its file. **Find programs in a folder...** offers unticked suggestions to review.
-**Learn by opening this card...** (under the fold-out below the list) opens the card, lets you look, and lists
-every program that appeared; tick the ones that belong to the game.
+**Learn by opening this card...** (in the fold-out **Find the programs this game starts by itself**, after Watch me
+start it called **Missing a program? Find more**) opens the card, lets you look, and lists every program that
+appeared; tick the ones that belong to the game.
 
 **Advanced: let only one program end the game...** adds a column **Ends the game**. Use it for a launcher with
 several games: for E6 Multisport only **E6 Product Launcher** ends the game, so a sport's **Exit Game** goes back
@@ -363,7 +394,8 @@ discard any current edits first. This one-step undo is cleared by deletion, reor
 or closing Settings. It is not a history of every change.
 
 Card saves, deletion and reordering keep a previous-settings file in `C:\ProgramData\BayLauncher\backups`; the
-newest 20 are kept. Settings > Tools > **Open data folder** lets you find them. They contain settings, not a
+newest 20 are kept. Settings > Tools > **Open the BayLauncher data folder** lets you find them (the `backups`
+folder). They contain settings, not a
 complete copy of the pictures. Use **Export settings and pictures...** for a full copy you can import through
 Tools. Ask BA Custom Products for help with a settings-only backup rather than guessing which file to replace on
 a working bay. A failed save leaves the previous configuration in use and keeps the edits available to correct.
@@ -376,7 +408,7 @@ separate from optional companions.
 
 1. Start with a working game card. To keep that card simple, choose **Duplicate**, then name the copy something
    guests recognise, such as **Golf + Video** or **Golf + Chat**.
-2. In **Programs to open**, expand **Also open another app (optional)** and choose **Add app or website…**.
+2. In **Programs to open**, expand **Also open an app or website (optional)** and choose **Add app or website…**.
 3. In **Choose what to open**, enter a name and choose **App or website in my normal browser** for an ordinary
    program or browser link. Choose **Website panel (Preview)** for the separate built-in website window below.
    Extra program arguments are for ordinary apps that need them, not website panels.
@@ -402,7 +434,10 @@ normal website, such as a sports provider's watch page; this is not a replacemen
 player. One built-in website panel can be configured on a card in this first version. If an earlier panel was deliberately
 kept open, close that panel before starting a different panel card: the new card leaves an already-open helper alone.
 
-Website panels require **Close every new app** to be off in the card's advanced settings, with browser programs kept out of the old opening, closing, ender and pre-close groups. This keeps the **Open in browser** fallback separate from the card's automatic cleanup.
+Website panels require **When the game ends, also close any other program that opened during the game** to be off in
+the card's advanced settings, with browser programs kept out of the card's opening, closing, game-ending and
+must-be-closed-first lists. This keeps the **Open in browser** fallback separate from the card's automatic cleanup.
+The companion editor cannot see those card settings: a conflict shows when you choose **Save card**.
 
 On **Screen, size and position**, choose the projector or TV. **Show website above the game (floating)** is selected initially: it
 requests a window above ordinary game windows. Choose a corner and adjust its size, then check the illustration.
@@ -438,10 +473,13 @@ continue. Neither a panel-start result nor a returned cards screen proves playba
 
 The companion editor offers these window choices:
 
-- **App chooses:** leave the app's own size and position alone.
+- **Let the app choose** (for the website panel: **Let the panel choose its window**): leave the app's own size and
+  position alone.
 - **Saved app window:** choose a screen and a size/position to restore when this card starts, where the app supports it.
-- **Floating app window:** use a supported app or built-in website panel above ordinary windows, with the card's
-  saved size and position. It is not a target-specific guarantee over only one named program.
+- **Floating app window** (for the website panel: **Show website above the game (floating)**): use a supported app
+  or built-in website panel above ordinary windows, with the card's saved size and position. It is not a
+  target-specific guarantee over only one named program. For the website panel, **Normal website window** is the
+  saved size and position without floating.
 - **Browser picture-in-picture (manual):** use the browser's floating video controls. BayLauncher does not automatically
   set that panel's screen, size or position, or close its browser for you.
 
@@ -562,16 +600,19 @@ the game before saving or making more card changes.
 
 ## Advanced settings and safe close lists
 
-- **Must be closed first** closes the named programs before starting the card. Use it only for known game
-  leftovers, never for Windows, launch-monitor maintenance or unrelated work.
+- **Must be closed first** closes the named programs before starting the card, and again if they start while the
+  game runs (except a name that is also one of the card's own programs). If they are not gone three seconds after closing, the card is not started ("Could not close ... first").
+  Use it only for known game leftovers, never for Windows, launch-monitor maintenance or unrelated work.
 - **When the game ends, also close any other program that opened during the game** is an optional wider cleanup
   setting. Leave it off unless you have reviewed why this particular card needs it. It can include unrelated new
-  windows opened during play. It does not close programs that were already running before the card was clicked,
+  windows opened during play, but not programs staff opened from the staff Desktop during the game. It does not close
+  programs that were already running before the card was clicked,
   and it is skipped when BayLauncher adopts a game that was already running. Recipes and Learn do not turn it on
   automatically.
 - **Add from a folder...** finds program names in a folder and its subfolders. Review the results; a folder can
   contain programs that should stay open. Recognised crash reporters, updaters and setup tools are skipped.
-- Settings > General controls how long programs get to close by themselves before being forced. For E6 use at
+- Settings > General controls how long programs get to close by themselves before being forced (a program closed
+  by force is closed together with the programs it started). For E6 use at
   least **30 seconds**; the E6 recipe raises a shorter setting to 30. Enders are closed after the other listed
   programs, so the E6 launcher is last. Trying or learning an unsaved E6 recipe also gives it at least 30 seconds,
   while leaving the saved global setting alone.
@@ -579,10 +620,11 @@ the game before saving or making more card changes.
   `UnityCrashHandler64`, system programs, elevated programs or unrelated background utilities to the close group.
   A game's dedicated connector such as `GSPconnect` is different: include it when it belongs to that game.
 - Windows programs, command and PowerShell windows, Python, Microsoft Edge/WebView2 and protected programs are
-  never closed by BayLauncher. Do not run the launcher as administrator to work around this protection.
+  never closed by BayLauncher. Other browsers (Chrome, Firefox and others) are not protected: a browser on a close list
+  closes every window of that browser. Do not run the launcher as administrator to work around this protection.
 - If a close-listed program is already open with a window when you click the card, BayLauncher may bring it
   forward as the running game. Windowless leftovers are closed before a fresh start. Keep unrelated always-on
   utilities off the list, and do not click again while **Opening ...** is showing.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

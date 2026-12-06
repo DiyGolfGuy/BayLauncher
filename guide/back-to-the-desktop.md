@@ -1,4 +1,4 @@
-[BayLauncher](../README.md) > Getting back to the Windows desktop
+[BA BayLauncher](../README.md) > Getting back to the Windows desktop
 
 # Getting back to the Windows desktop
 
@@ -17,11 +17,17 @@ There is always a way back. Keep this page handy for staff.
 *Way 1, the staff PIN: the PIN pad behind the lock button, and the staff menu that follows it. (1) Type the staff PIN. (2) OK. (3) Cancel goes back to the cards. (4) Desktop opens the normal Windows desktop. (5) Settings opens BayLauncher's settings.*
 
 ## The staff PIN
-- 4 to 8 digits. After 5 wrong tries the PIN pad locks for 5 minutes.
+- 4 to 8 digits. After 5 wrong tries the PIN pad locks for 5 minutes. Wrong tries add up until the right PIN is
+  entered (also across restarts); tries older than an hour are forgotten. **OK** with nothing typed uses no try.
 - Change it in Settings > General > **Change the staff PIN...**.
-- The PIN pad closes by itself after 30 seconds without input.
-- **Forgot it?** From the desktop (way 2 above), choose Start > BayLauncher > **Reset the staff PIN** and type a new
+- The PIN pad, and the staff menu after it, close by themselves after 30 seconds without input.
+- The lock button waits while a card is starting or closing. During a game it works when the cards screen can be
+  seen; when the game covers it, end the game first (back-to-games button), or use Ctrl+Alt+Del (way 2). **Desktop**
+  leaves a running game running.
+- The times (10 minutes, one-minute countdown, 30 seconds) are the starting values: Settings > **General** changes
+  them.
+- **Forgot it?** From the desktop (way 2 above), choose Start > BA BayLauncher > **Reset the staff PIN** and type a new
   one twice. The cards use it within seconds.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

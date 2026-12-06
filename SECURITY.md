@@ -1,4 +1,4 @@
-[BayLauncher](README.md) > Reporting a safety concern
+[BA BayLauncher](README.md) > Reporting a safety concern
 
 # Reporting a safety concern
 
@@ -11,4 +11,4 @@ file's SHA-256 checksum so you can check the file is the one BA Custom Products 
 [Installing](guide/installing.md) shows how.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

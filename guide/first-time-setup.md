@@ -1,4 +1,4 @@
-[BayLauncher](../README.md) > First-time setup
+[BA BayLauncher](../README.md) > First-time setup
 
 # First-time setup
 
@@ -6,7 +6,7 @@ The first time BayLauncher starts, a short setup opens over the cards. It cannot
 chosen, so no guest can set one.
 
 1. **Welcome:** what BayLauncher does.
-2. **How to get back to the desktop:** the four ways. Print them: Start > BayLauncher > How to get back to the desktop.
+2. **How to get back to the desktop:** the four ways. Print them: Start > BA BayLauncher > How to get back to the desktop.
 3. **Your staff PIN:** type it on the number pad (or the keyboard), press **OK**, type it again, **OK**. 4 to 8 digits.
    PINs like 0000 or 1234 are refused, because guests guess those first.
 4. **Which screen shows the cards:** choose the projector or main TV. "Show each screen's number" helps.
@@ -34,4 +34,4 @@ finished, start with a simple working card; use Settings > Cards to add pictures
 optional extra apps and a different layout.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

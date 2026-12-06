@@ -1,4 +1,4 @@
-[BayLauncher](../README.md) > The back-to-games button
+[BA BayLauncher](../README.md) > The back-to-games button
 
 # The back-to-games button
 
@@ -10,6 +10,10 @@ key).
 2. Press the keys (or the control-box button) you want. BayLauncher shows what it captured.
 3. **Save**. The combo works from then on. (A new bay starts with Ctrl+Alt+Home.)
 
+Use a key with Ctrl, Alt, Shift or the Windows key, or a lone F13 to F24 (some RF control boxes send those). A plain key
+and Shift with a letter or number are refused (typing a capital letter would end the game). If another program already
+uses the combination, Windows does not give it to BayLauncher, and BayLauncher says so: choose another one.
+
 ![Settings, the General tab. (1) The keys that end a game now. (2) Change: press it, then press the new keys or your control box button. (3) Save. (4) Change the staff PIN.](img/settings-general.png)
 
 *Settings, the General tab. (1) The keys that end a game now. (2) Change: press it, then press the new keys or your control box button. (3) Save. (4) Change the staff PIN.*
@@ -20,4 +24,4 @@ key).
 - No answer: the question closes by itself after a few seconds (Settings > General) and the game keeps running.
 
 ---
-BayLauncher owner guide, version 2026-12-02 (BayLauncher 1.0.10). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
