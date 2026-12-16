@@ -47,4 +47,4 @@ screen until you press **Use this look** (**Undo** goes back).
 - **Show the "click to play" hint** under the cards.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

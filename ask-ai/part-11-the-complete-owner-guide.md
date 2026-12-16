@@ -2,7 +2,7 @@ BA BayLauncher manual for AI assistants, part 11 of 11. The whole manual in one 
 
 # PART 11: The complete owner guide
 
-The owner guide, version 2026-12-06 (BA BayLauncher 1.1.0): 16 chapters, in the order of the printed guide. The
+The owner guide, version 2026-12-16 (BA BayLauncher 1.1.0): 16 chapters, in the order of the printed guide. The
 parts above explain the same program in more detail and in setup order; this is the guide itself.
 
 ## Chapter: BA BayLauncher
@@ -165,11 +165,27 @@ endorsed by or sponsored by them. It only starts and closes the programs you set
 3. Approve the Windows prompt. Installing needs an administrator account; day to day, nothing runs as administrator.
 4. The setup explains what BayLauncher does, shows the ways back to the desktop, asks you to accept the license
    agreement, and asks where to install (keep the folder it suggests).
-5. On the last page, leave "Open the 'Back to the desktop' sheet to print" ticked, print the sheet, and keep it next
+5. While it installs, a box lists what the setup does. **The first three lines say "ERROR: The process ... not
+   found."** for `BayLauncher.Watchdog.exe`, `BayLauncher.exe` and `BAWebPanel.exe`. That is normal: before copying
+   the files, the setup closes BayLauncher in case an older version is running, and "not found" only means nothing
+   was running. Wait until the last line says **Completed**, then choose **Next**. The bar can stand still for a while
+   on the biggest file, `BayLauncher.exe`, while an antivirus program checks it. More under **While it installs**
+   below.
+6. On the last page, leave "Open the 'Back to the desktop' sheet to print" ticked, print the sheet, and keep it next
    to the bay PC.
 
+### While it installs
+- **"ERROR: The process "..." not found."** (three lines at the top): normal on every first install, see step 5. On
+  an update where BayLauncher was running, the lines say "SUCCESS: ... has been terminated" instead.
+- The other lines ("Output folder", "Extract", "Create folder", "Create shortcut", and "Successfully processed 1
+  files; Failed processing 0 files" for the settings folder's permission) are the setup's record of its work.
+- **"Error opening file for writing"** with **Abort**, **Retry**, **Ignore**: a BayLauncher file is still in use or an
+  antivirus program holds it. Close BayLauncher (sign out other accounts that show the cards) and choose **Retry**.
+  Do not choose **Ignore**. If it keeps failing: **Abort**, restart the PC, and run the setup again.
+- If the setup stopped part way, run it again. It installs over what is there and keeps your cards and PIN.
+
 ### What installing changes
-- The program goes in `C:\Program Files\BA Custom Products\BayLauncher`, with a Start menu folder named BayLauncher
+- The program goes in `C:\Program Files\BA Custom Products\BayLauncher`, with a Start menu folder named BA BayLauncher
   and an entry in Settings > Apps > Installed apps.
 - Nothing starts by itself and no Windows account is changed. The cards only take over an account after you choose
   **Turn on BA BayLauncher for this account** (see [Turning BayLauncher on and off for an account](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/turn-on-and-off.md)).
@@ -1074,7 +1090,7 @@ one account at a time. Use the account the bay signs in with.
 
 ### Turn it off
 1. Get to the desktop (see [Getting back to the Windows desktop](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/back-to-the-desktop.md)).
-2. Run **Restore Windows Desktop** (the desktop shortcut, or Start > BayLauncher). It is safe to run twice.
+2. Run **Restore Windows Desktop** (the desktop shortcut, or Start > BA BayLauncher). It is safe to run twice.
 3. The next sign-in is the normal Windows desktop. BayLauncher keeps running until you sign out, so the cards can
    still come back after 10 idle minutes until then.
 
@@ -1091,7 +1107,7 @@ There is always a way back. Keep this page handy for staff.
 1. **Staff PIN**: the lock button (top right) > PIN > **Desktop**. After 10 minutes without anyone using the PC, a one-minute
    countdown shows, then the cards come back by themselves. Move the mouse to stay. Nothing you opened is closed.
 2. **Ctrl+Alt+Del** > Task Manager > **Run new task** > type `explorer.exe` > OK. The full desktop and taskbar appear.
-3. **Restore Windows Desktop** (desktop shortcut, or Start > BayLauncher): turns BayLauncher off for this account from
+3. **Restore Windows Desktop** (desktop shortcut, or Start > BA BayLauncher): turns BayLauncher off for this account from
    the next sign-in.
 4. **SAFE.txt**: create an empty file named `SAFE.txt` in `C:\ProgramData\BayLauncher`, then sign out and back in. You
    get the normal desktop. Delete the file and sign in again to go back to the cards.
@@ -1137,6 +1153,10 @@ be chosen again with **...**. Screens are matched by Windows' screen names, so c
   and what to know first, under **If Windows warns about the setup or blocks it**.
 - The browser will not keep the download, or an antivirus program removes it: see the same section. It also shows
   how to check that your file is the one BA Custom Products published.
+
+**The setup says "ERROR: The process ... not found."**
+- Normal, not a failed install: the setup first closes any running BayLauncher, and "not found" means nothing was
+  running. Wait for **Completed**, then **Next**. See [Installing](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/installing.md), **While it installs**.
 
 **A card does not open, or shows a problem after a while**
 - Open Settings > Cards and check each open step's program (**...**) and **Wait for**. A wrong Wait for makes the card
@@ -1223,7 +1243,7 @@ be chosen again with **...**. Screens are matched by Windows' screen names, so c
 - Only when you choose **Turn on BA BayLauncher for this account**: that one account's sign-in program (its "shell"
   setting) points at BayLauncher, and a **Restore Windows Desktop** shortcut goes on that account's desktop.
   **Restore Windows Desktop** puts it back.
-- A Start menu folder, BayLauncher, and an entry in Settings > Apps > Installed apps.
+- A Start menu folder, BA BayLauncher, and an entry in Settings > Apps > Installed apps.
 - Every account on the PC may write to `C:\ProgramData\BayLauncher` (a folder permission set when installing), so
   settings can be saved without administrator rights.
 
@@ -1250,4 +1270,4 @@ file's SHA-256 checksum so you can check the file is the one BA Custom Products 
 [Installing](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/installing.md) shows how.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

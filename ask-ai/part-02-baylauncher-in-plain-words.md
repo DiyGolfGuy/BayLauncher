@@ -126,4 +126,4 @@ account**. Other accounts on the PC stay normal.
 7. End of the day: shut the PC down as usual.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

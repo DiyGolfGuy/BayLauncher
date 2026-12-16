@@ -10,6 +10,10 @@
 - The browser will not keep the download, or an antivirus program removes it: see the same section. It also shows
   how to check that your file is the one BA Custom Products published.
 
+**The setup says "ERROR: The process ... not found."**
+- Normal, not a failed install: the setup first closes any running BayLauncher, and "not found" means nothing was
+  running. Wait for **Completed**, then **Next**. See [Installing](installing.md), **While it installs**.
+
 **A card does not open, or shows a problem after a while**
 - Open Settings > Cards and check each open step's program (**...**) and **Wait for**. A wrong Wait for makes the card
   wait until its timeout, then try once more, so "Opening ..." can show for about twice the timeout. While it shows,
@@ -59,4 +63,4 @@
   record what BayLauncher did, never the PIN.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

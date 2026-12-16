@@ -35,7 +35,7 @@
 - Only when you choose **Turn on BA BayLauncher for this account**: that one account's sign-in program (its "shell"
   setting) points at BayLauncher, and a **Restore Windows Desktop** shortcut goes on that account's desktop.
   **Restore Windows Desktop** puts it back.
-- A Start menu folder, BayLauncher, and an entry in Settings > Apps > Installed apps.
+- A Start menu folder, BA BayLauncher, and an entry in Settings > Apps > Installed apps.
 - Every account on the PC may write to `C:\ProgramData\BayLauncher` (a folder permission set when installing), so
   settings can be saved without administrator rights.
 
@@ -50,4 +50,4 @@ The optional website panel contacts the websites you open and their services, us
 privacy behavior. This is separate from the local launcher settings.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

@@ -51,4 +51,4 @@ leftovers by hand. Leave the card unchanged if a known working bay uses a differ
 programs before changing it.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

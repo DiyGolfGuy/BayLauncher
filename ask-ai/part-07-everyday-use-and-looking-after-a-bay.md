@@ -85,7 +85,9 @@ software on the new card too (each card is a whole game). Put the cards in order
 2. If any other Windows account on the PC uses the cards, sign it out first (the setup closes BayLauncher in every
    signed-in account).
 3. Run the setup on the bay PC and approve the Windows prompt. Windows may warn again (each new version starts
-   Windows' trust count from zero): see Part 3, stage 2.
+   Windows' trust count from zero): see Part 3, stage 2. While it installs, its first lines say "SUCCESS: ... has been
+   terminated" for each BayLauncher program that was running, and "ERROR: The process "..." not found." for each that
+   was not: both are normal (Part 3, stage 2, step 9). Wait for **Completed**.
 4. It replaces the program and keeps every card, picture, look, screen setting and the staff PIN (they live in
    `C:\ProgramData\BayLauncher`).
 5. Sign out and back in (or restart) to get the new version on the cards screen. Settings > **About** shows the
@@ -132,7 +134,7 @@ screens, try every card, then turn it on.
 - Until you decide otherwise, keeping everything installed: make an empty file `SAFE.txt` in
   `C:\ProgramData\BayLauncher`, then sign out and back in: the account gets the normal desktop. Delete `SAFE.txt` and
   sign in again to go back to the cards.
-- For good on that account: **Restore Windows Desktop** (desktop shortcut, or Start > BayLauncher). From the next
+- For good on that account: **Restore Windows Desktop** (desktop shortcut, or Start > BA BayLauncher). From the next
   sign-in the account starts to the normal desktop. **Turn on BA BayLauncher for this account** turns it on again.
 
 ## Removing BayLauncher
@@ -148,4 +150,4 @@ screens, try every card, then turn it on.
 The games, the launch monitor software and their settings are not touched by installing or removing BayLauncher.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

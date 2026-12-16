@@ -14,7 +14,7 @@ one account at a time. Use the account the bay signs in with.
 
 ## Turn it off
 1. Get to the desktop (see [Getting back to the Windows desktop](back-to-the-desktop.md)).
-2. Run **Restore Windows Desktop** (the desktop shortcut, or Start > BayLauncher). It is safe to run twice.
+2. Run **Restore Windows Desktop** (the desktop shortcut, or Start > BA BayLauncher). It is safe to run twice.
 3. The next sign-in is the normal Windows desktop. BayLauncher keeps running until you sign out, so the cards can
    still come back after 10 idle minutes until then.
 
@@ -23,4 +23,4 @@ one account at a time. Use the account the bay signs in with.
   normal desktop starts instead, until the next sign-in.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

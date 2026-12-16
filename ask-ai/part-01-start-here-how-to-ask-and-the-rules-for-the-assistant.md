@@ -5,7 +5,7 @@ BA BayLauncher manual for AI assistants, part 1 of 11. The whole manual in one f
 This file holds everything about BA BayLauncher (BayLauncher for short), the free game-card launcher for golf-simulator PCs by BA Custom
 Products, written so that an AI assistant (ChatGPT, Claude, Gemini, Copilot or another) can walk anyone through
 installing it, setting it up and using it, step by step, without having to ask anyone else. It is made from the
-program itself and from the owner guide, for BA BayLauncher 1.1.0 (manual and guide of 2026-12-06).
+program itself and from the owner guide, for BA BayLauncher 1.1.0 (manual and guide of 2026-12-16).
 
 It has these parts:
 
@@ -214,12 +214,16 @@ Short versions; the part named after each has the full steps. Ask what the scree
     BA branding on own pictures. (Part 3 stage 10.)
 11. **Windows blocks the setup:** "Windows protected your PC" > **More info** > **Run anyway**; Smart App Control has no
     Run anyway (the owner's choice to turn it off). (Part 3 stage 2.)
-12. **A check waits for the launch monitor and gives up:** **Change this check...** > **Read this window now** while the
+12. **The setup shows "ERROR: The process "BayLauncher.exe" not found."** (and the same for
+    `BayLauncher.Watchdog.exe` and `BAWebPanel.exe`) while installing: normal, not a failure. The setup first closes
+    any running BayLauncher; "not found" means nothing was running. Wait until the last line says **Completed**, then
+    **Next**. (Part 3 stage 2, step 9.)
+13. **A check waits for the launch monitor and gives up:** **Change this check...** > **Read this window now** while the
     launch monitor is connected, and use the words it lists. (Part 8, "The check never goes on".)
-13. **Video or a website next to the game:** a **Website panel (Preview)** extra on a copy of the card. (Part 3 stage 9b.)
-14. **Copy the setup to another bay:** Settings > **Tools** > **Export settings and pictures...**, then **Import settings
+14. **Video or a website next to the game:** a **Website panel (Preview)** extra on a copy of the card. (Part 3 stage 9b.)
+15. **Copy the setup to another bay:** Settings > **Tools** > **Export settings and pictures...**, then **Import settings
     and pictures...** on the other bay. (Part 7.)
-15. **Something not listed here:** use the map below, and ask the person for the exact words on the screen or a photo.
+16. **Something not listed here:** use the map below, and ask the person for the exact words on the screen or a photo.
 
 ## The first questions to ask
 
@@ -253,7 +257,7 @@ Then tell them the plan, with the stages from Part 3 that apply.
 | The person wants to... | Use |
 |---|---|
 | set up BayLauncher from nothing | Part 3, all stages in order |
-| install or update it, or Windows warns about the setup | Part 3 stages 1-2; Part 7 "Updating BayLauncher" |
+| install or update it, or Windows warns about the setup, or the setup shows "ERROR ... not found" lines | Part 3 stages 1-2; Part 7 "Updating BayLauncher"; Part 8 "The setup shows ERROR lines, stops or stands still" |
 | make a card for their launch monitor and game | Part 3 stages 5-9, and their setup in Part 4 |
 | set up GSPro with ProTee and ProTee AutoStart | Part 4 "ProTee VX with GSPro and ProTee AutoStart" |
 | set up TruGolf E6 / Multisport | Part 4 "TruGolf Multisport (E6 Product Launcher)" |
@@ -275,4 +279,4 @@ Then tell them the plan, with the stages from Part 3 that apply.
 | understand a word | Part 2, "The words used in this manual" |
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

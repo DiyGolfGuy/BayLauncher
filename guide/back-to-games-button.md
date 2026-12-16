@@ -24,4 +24,4 @@ uses the combination, Windows does not give it to BayLauncher, and BayLauncher s
 - No answer: the question closes by itself after a few seconds (Settings > General) and the game keeps running.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

@@ -217,4 +217,4 @@ settings stay; the log says why).
 - Several pictures on one screen change every few seconds (the screen's **Change picture every**), with a short fade.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

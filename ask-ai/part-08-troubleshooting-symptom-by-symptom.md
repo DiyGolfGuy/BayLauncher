@@ -52,6 +52,24 @@ owner's choice to turn it off), the browser holding the download back, another a
 `Get-FileHash` (Part 3, stage 1). The setup's own warnings (ARM, Windows Server, old Windows, small screen, another
 kiosk program) are explained in Part 3, stage 2.
 
+## The setup shows ERROR lines, stops or stands still
+
+- **"ERROR: The process "BayLauncher.Watchdog.exe" not found."**, the same for `BayLauncher.exe` and `BAWebPanel.exe`,
+  at the top of the Installing page: normal. Before copying, the setup closes any running BayLauncher, and "not
+  found" is Windows' way of saying nothing was running. It is not a failed install. Wait for the last line,
+  **Completed**, then **Next** and **Finish**. Every first install shows these three lines.
+- **The bar stands still** (often on "Extract: BayLauncher.exe... nn%", the biggest file): usually an antivirus
+  program checking the new file. Wait a few minutes. If nothing moves after about five minutes, restart the PC and run
+  the setup again.
+- **"Error opening file for writing: ..."** with **Abort**, **Retry**, **Ignore**: a BayLauncher file is in use or held
+  by an antivirus program. Close BayLauncher everywhere (sign out other accounts that show the cards), then **Retry**.
+  Never **Ignore**. Still failing: **Abort**, restart the PC, run the setup again.
+- **The setup was closed or stopped part way:** run it again; it installs over what is there and keeps the cards,
+  pictures and staff PIN.
+- **The setup does not open at all, or Windows blocks it:** the section above.
+- **After Finish, nothing happens:** that is right: installing starts nothing. Next: Start > BA BayLauncher >
+  **BA BayLauncher in a window (setup and testing)** (the next section).
+
 ## Installed, but no cards appear
 
 - Installing starts nothing. Start > BA BayLauncher > **BA BayLauncher in a window (setup and testing)**.
@@ -277,7 +295,7 @@ read words (the log says once if Windows cannot read text).
 
 On a turned-on bay the watchdog starts it again. If a game was running, BayLauncher takes it over again ("Resuming in
 game"). Three closes within two minutes: the normal desktop starts until the next sign-in. If BayLauncher cannot start
-at all, it closes so the watchdog can try again (in a window it says "BayLauncher could not start: ..."). After a one-off
+at all, it closes so the watchdog can try again (in a window it says "BA BayLauncher could not start: ..."). After a one-off
 error in a button it shows "Something went wrong: ... BayLauncher keeps running." Send the logs to BA Custom Products if
 it happens again.
 
@@ -301,4 +319,4 @@ titles from the PC, never the PIN) and any `click-not-made-...jpg` picture. For 
 harm a PC or lock someone out), contact BA Custom Products before posting details publicly.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

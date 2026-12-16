@@ -627,4 +627,4 @@ the game before saving or making more card changes.
   utilities off the list, and do not click again while **Opening ...** is showing.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

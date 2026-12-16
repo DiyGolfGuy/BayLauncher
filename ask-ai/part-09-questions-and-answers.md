@@ -203,6 +203,12 @@ protection is on: it does not run unsigned programs it does not know and cannot 
 BayLauncher runs on that PC only if the owner chooses to turn Smart App Control off. Part 3, stage 2 has the steps and
 what to know first, and how to check the download against its published SHA-256 checksum.
 
+**The setup says "ERROR: The process "BayLauncher.exe" not found." Did the install fail?** No. Before it copies the
+new files, the setup closes BayLauncher in case an older version is running. When it is not running (always on a first
+install), Windows answers "not found" for each of the three program names (`BayLauncher.Watchdog.exe`,
+`BayLauncher.exe`, `BAWebPanel.exe`). It means only "nothing to close". Let the setup run until the last line says
+**Completed**, then **Next** and **Finish**. Part 3, stage 2, step 9 explains every line on that page.
+
 **Is the file safe? How do I know it is the real one?** Download it only from the link on bacustomproducts.com or the
 BayLauncher page on GitHub. Every release lists the setup's SHA-256 checksum; Part 3, stage 2 shows how to compare it.
 Each setup from 1.0.8 on has been scanned with Microsoft Defender with nothing found (from 1.0.9 on, before it was
@@ -236,4 +242,4 @@ or sign-in windows). Use **Open in
 browser** for sites that need it.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

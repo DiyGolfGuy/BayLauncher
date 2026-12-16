@@ -226,4 +226,4 @@ card's own program: a browser on a card closes every window of that browser when
 all while that browser is already open (it is taken over instead). Microsoft Edge is never closed by BayLauncher.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

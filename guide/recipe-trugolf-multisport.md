@@ -51,4 +51,4 @@ starts normally and TruGolf's activation is still intact. A sport returning stra
 it was made an ender, or no explicit launcher ender was set.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

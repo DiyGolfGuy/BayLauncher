@@ -11,4 +11,4 @@ file's SHA-256 checksum so you can check the file is the one BA Custom Products 
 [Installing](guide/installing.md) shows how.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

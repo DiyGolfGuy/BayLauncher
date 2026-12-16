@@ -84,7 +84,7 @@ Optional, to be sure the file is the one BA Custom Products published (**Check y
    needs an administrator account.
 4. **Warnings the setup may show first** (each asks "Install anyway?", with **No** as the safe default):
    - 32-bit Windows: it stops; BayLauncher cannot be installed there.
-   - An ARM processor ("BayLauncher is made and tested for Intel and AMD PCs"), Windows Server, a Windows older than
+   - An ARM processor ("BA BayLauncher is made and tested for Intel and AMD PCs"), Windows Server, a Windows older than
      Windows 10 version 22H2, a main screen smaller than 1280 x 720, or "This Windows account already starts another
      program instead of the desktop" (another kiosk or launcher program; turning BayLauncher on for that account would
      replace it). Read the message; if unsure, choose **No** and ask.
@@ -93,11 +93,46 @@ Optional, to be sure the file is the one BA Custom Products published (**Check y
 6. **Before you install: how to get back to the desktop:** the four ways back (Part 8). Read them. **Next**.
 7. **License agreement:** read it, tick that you accept, **Next**.
 8. **Install folder:** keep `C:\Program Files\BA Custom Products\BayLauncher`. **Install**.
-9. **BA BayLauncher is installed:** leave **Open the 'Back to the desktop' sheet to print** ticked and choose **Finish**.
-   Print the sheet that opens (a PDF) and keep it next to the bay PC.
+9. **Installing** ("Please wait while BA BayLauncher <version> is being installed."): a green bar, and under it a box
+   that lists each thing the setup does. **Next** stays grey until it is finished. It takes from a few seconds to a
+   minute or two. The big file `BayLauncher.exe` takes longest, and the bar can stand still on a line such as
+   "Extract: BayLauncher.exe... 80%" while an antivirus program checks the new file: wait. The last line says
+   **Completed** and **Next** can be pressed. **Next**.
+   - **Three lines that start with "ERROR" at the top of the box are normal, not a failed install.** Before it copies
+     the files, the setup closes BayLauncher in case an older version is running (that is how an update replaces the
+     program). It asks Windows to close three program names, and when one is not running Windows answers in its own
+     blunt way:
+     ```
+     ERROR: The process "BayLauncher.Watchdog.exe" not found.
+     ERROR: The process "BayLauncher.exe" not found.
+     ERROR: The process "BAWebPanel.exe" not found.
+     ```
+     That only means "there was nothing to close". On a first install, or when BayLauncher was not running, all three
+     appear every time. Nothing needs doing: let the setup finish. (`BAWebPanel.exe` is BayLauncher's own optional
+     website panel.) When an update finds BayLauncher running, the line says "SUCCESS: The process ... has been
+     terminated." or "SUCCESS: Sent termination signal to the process ..." instead. On a Windows in another language
+     these lines are in that language.
+   - The other lines are the setup's record of its work and are normal too: "Output folder: ...", "Extract: ...",
+     "Create folder: ...", "Create shortcut: ...", and two lines about `C:\ProgramData\BayLauncher` ("processed file:
+     ..." and "Successfully processed 1 files; Failed processing 0 files": that is the folder permission that lets
+     every account save settings; "Failed processing 0 files" means none failed).
+   - **A box "Error opening file for writing: ..."** with **Abort**, **Retry** and **Ignore**: a BayLauncher file is
+     still in use, or an antivirus program is holding or removing it. Close BayLauncher if it is open anywhere (sign
+     out any other Windows account that shows the cards), wait a few seconds, and choose **Retry**. Do not choose
+     **Ignore**: that file would be left old or missing. If **Retry** keeps failing, choose **Abort**, restart the PC
+     and run the setup again. If an antivirus program removed the file, see "Another antivirus program blocks or
+     removes the file" above.
+   - **If the setup stopped before Completed** (closed, **Abort**, the PC restarted): run it again. It installs over
+     what is there and keeps the cards, pictures and staff PIN.
+10. **BA BayLauncher is installed:** the page lists what to do next (start **BA BayLauncher in a window**, which opens the
+   first-time setup when there is no staff PIN yet; later turn it on for the bay's account) and the ways back to the
+   desktop. Leave **Open the 'Back to the desktop' sheet to print** ticked and choose **Finish**. Print the sheet that
+   opens (a PDF) and keep it next to the bay PC. The link **BA BayLauncher owner guide and help** opens the BayLauncher
+   page on GitHub.
 
-Installing starts nothing and changes no Windows account. It adds the program, a Start menu folder **BayLauncher**
-and an entry in Windows Settings > Apps > Installed apps.
+Installing starts nothing and changes no Windows account. It adds the program, a Start menu folder **BA BayLauncher**
+and an entry **BA BayLauncher** in Windows Settings > Apps > Installed apps (publisher BA Custom Products LLC). An update
+from a version before 1.1.0 removes the old Start menu folder **BayLauncher**, so there is one folder.
 
 **Checkpoint:** Start menu > **BA BayLauncher** folder exists, with its entries (listed in Part 5, "The Start menu").
 
@@ -191,15 +226,15 @@ can only see programs that start while it watches. End any running card first.
    - Click through the game's screens (Play, Practice, the range, a notice) until a guest could start hitting balls.
    - The bar's lower line shows what it has seen so far ("Seen so far: ... · 3 clicks in them").
 6. Press **Ready: guests could play now** on the bar. If a full-screen game hides the bar, press the back-to-games
-   button (Ctrl+Alt+Home on a new bay) instead: it means Ready too. "Reading what was seen..." shows for a few seconds.
+   button (Ctrl+Alt+Home on a new bay) instead: it means Ready too. "Reading what was seen..." shows for a few seconds (up to about 20).
 7. BayLauncher's windows come back on page 2, with a green summary: "BayLauncher saw 2 programs to open, 4 programs
    to close with the card and 3 clicks. Check them here and on the next two pages, then try the card." Read the notes
    under it (Part 8 explains each one).
 8. BayLauncher asks: "The programs you started are still open: ... Close them now, so you can try the card by itself
    on the last page?" Choose **Yes** (or close them yourself), otherwise the try later finds them already running.
-   **Yes** gives them the time in Settings > **General** (**Seconds a program gets to close before it is forced**, 8
-   to start) and then closes them by force. For TruGolf (E6 Product Launcher), choose **No** and close the launcher
-   yourself the normal way, or first set that time to 30.
+   **Yes** asks them to close, then forces any that are left after the time in Settings > **General** (**Seconds a
+   program gets to close before it is forced**, 8 to start; at least 30 when E6 Product Launcher is one of them, so
+   TruGolf's launcher can shut down normally).
 
 **Checkpoint:** page 2 lists the programs you start by hand, numbered in order, each with its file location.
 
@@ -296,7 +331,7 @@ opens ready to play." Choose **Next** (or add a launch monitor check first, stag
 If you clicked through the game while BayLauncher watched, every click is listed here, in the order it is made:
 
 - A picture of the spot with a red ring where it clicks.
-- "Click 1 of 3", the program and window it is made in, and (with two or more programs) "Made after program 2
+- "Click 1 of 3" (or "Step 2 of 4: click" once the card has a check), the program and window it is made in, and (with two or more programs) "Made after program 2
   (GSPro) has opened."
 - **Wait before this click:** seconds. For the first click it counts from the moment its program's window shows;
   for the others from the click before.
@@ -363,7 +398,8 @@ makes these clicks itself.
   the screen's words are read; click again to change your mind). The click keeps its place in the list, its other
   words, pick and skip choices, and takes the new spot, picture and words. Its **Give up after** keeps the longer of
   the two times, and its **Wait before this click** stays as it was (a click that waited by time and now waits for
-  words drops to 1 second at most).
+  words drops to 1 second at most; a click that still cannot read words keeps the longer of its old wait and the new
+  one).
 - **Add a click...** (or **Add one click...** on an empty page) does the same for a new click at the end.
 - Here, unlike Watch me start it, a click in a program that was already open counts.
 
@@ -562,8 +598,9 @@ start say so; choose another one.
 
 On the same tab: **Seconds before "End this game?" closes by itself** (6), **After Desktop: minutes without input
 before going back to the games** (10), **Countdown seconds before going back** (60), **Seconds before the PIN pad
-closes by itself** (30), **Seconds a program gets to close before it is forced** (8; for all cards; saving a TruGolf
-Multisport card raises it to 30, keep it at 30 or more on such a bay). Change
+closes by itself** (30), **Seconds a program gets to close before it is forced** (8; for all cards; saving a card where
+**E6 Product Launcher** is ticked under **Ends the game** raises it to 30 (after Watch me start it, only once you tick
+it there, stage 9); keep it at 30 or more on such a bay). Change
 them only if you need to; **Save** keeps them, **Undo** goes back.
 
 **Checkpoint:** start a card, press the button: **End this game?** appears; **Yes, end it** closes the game and the
@@ -607,7 +644,7 @@ On the turned-on bay, do a guest's whole visit for every card:
 
 ## Stage 14: Hand it over to staff
 
-1. Print **How to get back to the desktop** (Start > BayLauncher) and keep it next to the PC.
+1. Print **How to get back to the desktop** (Start > BA BayLauncher) and keep it next to the PC.
 2. Make sure the staff who need it know the PIN, and that guests do not.
 3. Show staff: the lock button (top-right corner), the back-to-games button, and where the logs are (Settings >
    **Tools** > **Open the logs folder**).
@@ -623,4 +660,4 @@ On the turned-on bay, do a guest's whole visit for every card:
 The bay is set up.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

@@ -12,11 +12,27 @@
 3. Approve the Windows prompt. Installing needs an administrator account; day to day, nothing runs as administrator.
 4. The setup explains what BayLauncher does, shows the ways back to the desktop, asks you to accept the license
    agreement, and asks where to install (keep the folder it suggests).
-5. On the last page, leave "Open the 'Back to the desktop' sheet to print" ticked, print the sheet, and keep it next
+5. While it installs, a box lists what the setup does. **The first three lines say "ERROR: The process ... not
+   found."** for `BayLauncher.Watchdog.exe`, `BayLauncher.exe` and `BAWebPanel.exe`. That is normal: before copying
+   the files, the setup closes BayLauncher in case an older version is running, and "not found" only means nothing
+   was running. Wait until the last line says **Completed**, then choose **Next**. The bar can stand still for a while
+   on the biggest file, `BayLauncher.exe`, while an antivirus program checks it. More under **While it installs**
+   below.
+6. On the last page, leave "Open the 'Back to the desktop' sheet to print" ticked, print the sheet, and keep it next
    to the bay PC.
 
+## While it installs
+- **"ERROR: The process "..." not found."** (three lines at the top): normal on every first install, see step 5. On
+  an update where BayLauncher was running, the lines say "SUCCESS: ... has been terminated" instead.
+- The other lines ("Output folder", "Extract", "Create folder", "Create shortcut", and "Successfully processed 1
+  files; Failed processing 0 files" for the settings folder's permission) are the setup's record of its work.
+- **"Error opening file for writing"** with **Abort**, **Retry**, **Ignore**: a BayLauncher file is still in use or an
+  antivirus program holds it. Close BayLauncher (sign out other accounts that show the cards) and choose **Retry**.
+  Do not choose **Ignore**. If it keeps failing: **Abort**, restart the PC, and run the setup again.
+- If the setup stopped part way, run it again. It installs over what is there and keeps your cards and PIN.
+
 ## What installing changes
-- The program goes in `C:\Program Files\BA Custom Products\BayLauncher`, with a Start menu folder named BayLauncher
+- The program goes in `C:\Program Files\BA Custom Products\BayLauncher`, with a Start menu folder named BA BayLauncher
   and an entry in Settings > Apps > Installed apps.
 - Nothing starts by itself and no Windows account is changed. The cards only take over an account after you choose
   **Turn on BA BayLauncher for this account** (see [Turning BayLauncher on and off for an account](turn-on-and-off.md)).
@@ -76,4 +92,4 @@ PC, Windows Server, Windows older than Windows 10 version 22H2, a main screen sm
 that already starts another kiosk or launcher program instead of the desktop.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

@@ -9,4 +9,4 @@ out and back in, or start Start > BA BayLauncher > BA BayLauncher in a window (s
 **About** shows the version.
 
 ---
-BA BayLauncher owner guide, version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher owner guide, version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

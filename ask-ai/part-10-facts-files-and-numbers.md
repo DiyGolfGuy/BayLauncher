@@ -50,7 +50,7 @@ Updating keeps everything in `C:\ProgramData\BayLauncher`. Uninstalling asks whe
 | Back to the games after Desktop | 10 min | 0.5 to 240 | General |
 | Countdown before going back | 60 s | 5 to 600 | General |
 | PIN pad (and staff menu) closes after | 30 s | 5 to 600 | General |
-| Time a program gets to close before it is forced | 8 s | 1 to 120, for all cards (a TruGolf Multisport card raises it to 30) | General |
+| Time a program gets to close before it is forced | 8 s | 1 to 120, for all cards (saving a card where E6 Product Launcher ends the game raises it to 30) | General |
 | Staff PIN | none | 4 to 8 digits; no repeats like 0000, no runs like 1234 | setup, General |
 | Wrong PINs before a lockout / lockout | 5 / 5 minutes (tries older than an hour are forgotten) | fixed | |
 | A program's wait for its window | 60 s (Watch me: 3 x its start time + 30, 60 to 900; AutoStart setup 660; TruGolf setup 120) | more than 0 | builder page 2 |
@@ -74,7 +74,7 @@ Updating keeps everything in `C:\ProgramData\BayLauncher`. Uninstalling asks whe
 
 ## What BayLauncher changes in Windows
 
-- Installing: the program folder, the Start menu folder **BayLauncher**, an entry in Installed apps, and
+- Installing: the program folder, the Start menu folder **BA BayLauncher**, an entry in Installed apps, and
   `C:\ProgramData\BayLauncher` (every account may write there, so settings save without administrator rights).
 - Only with **Turn on BA BayLauncher for this account**: that one account's start program (its "shell" setting) points at
   BayLauncher's watchdog, and a **Restore Windows Desktop** shortcut goes on that account's desktop. **Restore Windows
@@ -124,4 +124,4 @@ trademarks of their owners; BayLauncher is not affiliated with, endorsed by or s
 and closes the programs you set up; it does not change them.
 
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

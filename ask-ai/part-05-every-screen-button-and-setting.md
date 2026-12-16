@@ -400,7 +400,7 @@ number (0 or more)."), **Darken (carousel screen)**, **Save screen** ("Screen 2 
 | **After Desktop: minutes without input before going back to the games** | 10 | 0.5 to 240 (use a dot for decimals) |
 | **Countdown seconds before going back** | 60 | 5 to 600 |
 | **Seconds before the PIN pad closes by itself** | 30 | 5 to 600 |
-| **Seconds a program gets to close before it is forced** | 8 | 1 to 120, for all cards (saving a TruGolf Multisport card raises it to 30; keep it at 30 or more on such a bay) |
+| **Seconds a program gets to close before it is forced** | 8 | 1 to 120, for all cards (saving a card where **E6 Product Launcher** is ticked under **Ends the game** raises it to 30; keep it at 30 or more on such a bay) |
 
 **Save** ("Saved."), **Undo** ("Back to the saved values."). **Staff PIN**: **Change the staff PIN...** (window "Change
 the staff PIN": **New PIN (4 to 8 digits)**, **New PIN again**, **Save** / **Cancel**; the old PIN is not asked for).
@@ -420,7 +420,7 @@ Out-of-range values say so, for example "Close seconds: use 1 to 120."
 
 ### About tab
 
-"BayLauncher", "Version 1.1.0", **Free, with everything** ("BayLauncher is free for everyone, with every feature:
+"BA BayLauncher", "Version 1.1.0", **Free, with everything** ("BA BayLauncher is free for everyone, with every feature:
 the BA Custom Products backgrounds, or your own background and screen pictures with no BA branding."), the help address
 github.com/DiyGolfGuy/BayLauncher, **Ask an AI** (the lines to paste into ChatGPT, Claude or another assistant, with
 this version, and **Copy**: "Copied. Paste it into ChatGPT, ..."), and the copyright and trademark line.
@@ -434,13 +434,13 @@ Window "BA BayLauncher help & ideas": the owner guide built into the program (wi
 the guide's "Ask an AI" section), the chapter list (the first is "Start here"). Links to websites open the normal
 browser.
 
-## The Start menu folder "BayLauncher"
+## The Start menu folder "BA BayLauncher"
 
 | Entry | What it does |
 |---|---|
 | **Turn on BA BayLauncher for this account** | Makes the signed-in account start into the cards from the next sign-in (Part 3, stage 12). |
 | **Restore Windows Desktop** | Makes the signed-in account start to the normal desktop from the next sign-in, and starts the desktop now. Safe to run twice. |
-| **BA BayLauncher in a window (setup and testing)** | Starts BayLauncher in a normal window. If BayLauncher already runs in this account (a turned-on bay), it brings the full-screen cards back instead. With `SAFE.txt` present it does not open BayLauncher: it starts the normal desktop if needed and says "BayLauncher does not start while SAFE.txt is in ..." (delete SAFE.txt to use BayLauncher again). |
+| **BA BayLauncher in a window (setup and testing)** | Starts BayLauncher in a normal window. If BayLauncher already runs in this account (a turned-on bay), it brings the full-screen cards back instead. With `SAFE.txt` present it does not open BayLauncher: it starts the normal desktop if needed and says "BA BayLauncher does not start while SAFE.txt is in ..." (delete SAFE.txt to use BayLauncher again). |
 | **How to get back to the desktop** | The one-page sheet to print (PDF). |
 | **BA BayLauncher owner guide** | The owner guide (PDF). |
 | **Reset the staff PIN** | Asks for a new PIN twice and saves it; clears a PIN lockout. No old PIN or administrator needed. "The new staff PIN is saved." The cards use it within about a second (after the game, if one runs). |
@@ -448,15 +448,21 @@ browser.
 
 ## The setup and the uninstaller
 
-The setup's pages are in Part 3, stage 2. The uninstaller: "This removes BayLauncher from this PC. Any Windows account
-that started into the BayLauncher cards gets the normal desktop at its next sign-in. You will be asked whether to keep
+The setup's pages are in Part 3, stage 2. The uninstaller: "This removes BA BayLauncher from this PC. Any Windows account
+that started into the BA BayLauncher cards gets the normal desktop at its next sign-in. You will be asked whether to keep
 your settings, card pictures and logs." It closes BayLauncher in every signed-in account, makes the account it runs in
 start to the normal desktop again (and removes its **Restore Windows Desktop** shortcut), removes the program, the Start
-menu folder and the Installed apps entry, and asks "Also delete BayLauncher's settings, card pictures and logs?
+menu folder and the Installed apps entry, and asks "Also delete BA BayLauncher's settings, card pictures and logs?
 (C:\ProgramData\BayLauncher) Choose No to keep them for a later reinstall." (**No** is the default.)
 
 Updating (running a newer setup) closes BayLauncher in every signed-in account and does not start it again: sign out
 and back in afterwards.
 
+Both the setup and the uninstaller start by closing BayLauncher, and their list of details shows what Windows answered
+for each of the three programs (`BayLauncher.Watchdog.exe`, `BayLauncher.exe`, `BAWebPanel.exe`): "SUCCESS: ... has
+been terminated" (or "Sent termination signal") when it was running, and "ERROR: The process "..." not found." when it
+was not. Both are normal (Part 3, stage 2, step 9). The uninstaller's details also say "This account starts to the
+normal Windows desktop again." when it removed this account's turn-on setting.
+
 ---
-BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-06 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
+BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.
