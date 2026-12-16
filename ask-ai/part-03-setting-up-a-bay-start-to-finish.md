@@ -80,8 +80,9 @@ Optional, to be sure the file is the one BA Custom Products published (**Check y
      BA Custom Products first.
    - **Another antivirus program blocks or removes the file:** check the download (stage 1), then tell BA Custom
      Products through bacustomproducts.com which antivirus it was and what it said.
-3. **Approve the Windows prompt** ("Do you want to allow this app to make changes to your device?"): **Yes**. This
-   needs an administrator account.
+3. **Approve the Windows prompt** ("Do you want to allow this app from an unknown publisher to make changes to your
+   device?", with `BayLauncher-Setup.exe` and "Publisher: Unknown"; "unknown publisher" because the setup is not
+   signed, see step 2): **Yes**. This needs an administrator account.
 4. **Warnings the setup may show first** (each asks "Install anyway?", with **No** as the safe default):
    - 32-bit Windows: it stops; BayLauncher cannot be installed there.
    - An ARM processor ("BA BayLauncher is made and tested for Intel and AMD PCs"), Windows Server, a Windows older than

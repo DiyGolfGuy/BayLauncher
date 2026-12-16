@@ -126,7 +126,9 @@ Would you rather ask than read? Copy these lines into ChatGPT, Claude or another
 at the end, and send it. The link is a complete step-by-step manual written for AI assistants: the whole setup in
 order, every screen, button and setting, setups for each launch monitor and game, troubleshooting, and this guide. The
 assistant asks about your bay and walks you through it one step at a time. Not sure what to ask? End with "Walk me
-through setting up BA BayLauncher from the start."
+through setting up BA BayLauncher from the start." Stuck part way, for example while installing? Add a photo of the
+screen and ask "What is this, and what do I do next?": the assistant works out where you are and takes you on from
+there.
 
 ```
 Please read https://raw.githubusercontent.com/DiyGolfGuy/BayLauncher/main/ASK-AI.md first.
