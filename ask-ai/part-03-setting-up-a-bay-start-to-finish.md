@@ -8,12 +8,13 @@ apply (for example stage 9b, extra apps, is optional). Plan about 30 to 60 minut
 
 ## Stage 0: Before you start
 
-Go through this list with the person. Each point saves trouble later.
+Go through this list with the person. Each point saves trouble later. Skip the points the first questions (Part 1)
+already answered.
 
-1. **The PC:** Windows 11, 64-bit (Windows 10 64-bit, version 22H2, may work). Settings > System > About shows
-   "64-bit operating system". A screen of at least 1280 x 720.
-2. **An administrator account** to install with (the account that installs programs on that PC). Day to day nothing
-   runs as administrator.
+1. **The PC:** Windows 11, 64-bit (Windows 10 64-bit, version 22H2, may work). Windows Settings > **System** > **About** shows
+   "64-bit operating system" (Part 2, "Windows basics": Windows Settings is not BayLauncher's Settings). A screen of at least 1280 x 720.
+2. **An administrator account** to install with (the account that installs programs on that PC; Part 2, "Windows
+   basics", shows how to check). Day to day nothing runs as administrator.
 3. **The games and the launch monitor software are installed and work by hand.** Start the whole thing once by hand
    the way guests will use it, all the way to hitting a shot. BayLauncher can only start what already works. Note
    the order: what do you open first, what do you click, where do you end up.
@@ -24,8 +25,9 @@ Go through this list with the person. Each point saves trouble later.
    that runs as administrator. (If the program then refuses to work, ask that program's maker; do not run BayLauncher
    as administrator instead.)
 6. **Programs that start by themselves with Windows:** a golf program that starts with Windows (in its own settings,
-   or in Task Manager > **Startup apps**) should be switched off there, so it only opens when the card starts it.
-   For ProTee AutoStart: turn off its own "start with Windows" option too.
+   or in Task Manager > **Startup apps** > select it > **Disable**) should be switched off there, so it only opens
+   when the card starts it. For ProTee AutoStart: turn off its own "start with Windows" option too, and disable it in
+   **Startup apps** if it is listed there.
 7. **Which Windows account will the bay use?** On a business bay, often one account used only for the bay. At home,
    the account you use every day works too, but then that account starts into the cards (your own work is one PIN
    away). Some owners make a separate Windows account for the bay; that is done in Windows Settings > Accounts, and
@@ -72,7 +74,7 @@ Optional, to be sure the file is the one BA Custom Products published (**Check y
      on mostly on newer PCs. While it is on, Windows does not run an unsigned program that Microsoft's service does
      not know yet, and it has no way to allow just one program; it can block the setup and BayLauncher itself. On
      such a PC BayLauncher runs only if the owner chooses to turn Smart App Control off: Start, type **Smart App
-     Control** and open it (or Settings > Privacy & security > Windows Security > App & browser control > **Smart
+     Control** and open it (or Windows Settings > Privacy & security > Windows Security > App & browser control > **Smart
      App Control settings**), choose **Off**, confirm, and run the setup again. Know first: off means off for every
      program on the PC; Microsoft Defender and the "Windows protected your PC" check stay on; Microsoft says recent
      Windows 11 updates let you turn it back on in the same place, while on a PC without those updates it stays off
@@ -135,11 +137,13 @@ Installing starts nothing and changes no Windows account. It adds the program, a
 and an entry **BA BayLauncher** in Windows Settings > Apps > Installed apps (publisher BA Custom Products LLC). An update
 from a version before 1.1.0 removes the old Start menu folder **BayLauncher**, so there is one folder.
 
-**Checkpoint:** Start menu > **BA BayLauncher** folder exists, with its entries (listed in Part 5, "The Start menu").
+**Checkpoint:** the Start menu has the folder **BA BayLauncher**, with its entries (listed in Part 5, "The Start menu
+folder"). To find it: open Start and type `BayLauncher`, or Start > **All** > scroll to B (Part 2, "Windows basics").
 
 ## Stage 3: The first-time setup
 
-1. Start > **BA BayLauncher** > **BA BayLauncher in a window (setup and testing)**. The cards open in a normal window
+1. Start > **BA BayLauncher** > **BA BayLauncher in a window (setup and testing)** (open Start and type `BayLauncher`
+   to find it). The cards open in a normal window
    ("BA BayLauncher (in a window)"), and because there is no staff PIN yet, the window **BA BayLauncher setup** opens over it.
    (On a PC that already has a PIN, the setup does not open by itself: Settings > **Tools** > **Run the first-time
    setup again**.)
@@ -167,9 +171,14 @@ The pages:
 6. **Your first game card.** Choose how to make it:
    - **Watch me start my game (easiest: any launch monitor, any game)** (recommended): the card builder opens when
      the setup is finished (Part 3, stage 5).
-   - **GSPro with ProTee AutoStart:** fill in **Name on the card** and **Program** (**Browse...** to ProTee
-     AutoStart; it is looked for by itself in the usual folders). The card gets **A program that finishes the start by
-     itself: ProTeeAutoStart** (Part 4).
+   - **GSPro with ProTee AutoStart:** fill in **Name on the card** and **Program**. The setup looks for AutoStart's
+     program by itself (a file with AutoStart in its name, ending in `.exe`, in a folder with ProTee in its name under
+     Program Files, the user's programs folder or C:\) and fills in the box when it finds it. If the box stays empty,
+     **Next** says "Choose the program with Browse... (that file was not found)": choose **Browse...** and pick it
+     (Part 2, "Windows basics", "Finding a program's file": right-click the AutoStart shortcut used today > **Open file
+     location**). Pick AutoStart's program, not GSPro. ProTee AutoStart is free from
+     github.com/DiyGolfGuy/Protee-VX-Gspro-Smart-Start-up. The card gets **A program that finishes the start by itself:
+     ProTeeAutoStart** (Part 4).
    - **TruGolf Multisport (E6 Product Launcher):** finds the launcher and lists every sport it finds under
      **Programs to close at the end of a game**. It also sets "Seconds a program gets to close" to at least 30 for
      all cards.
@@ -189,7 +198,9 @@ The pages:
 - **Choosing a card:** click a side card to bring it to the middle; click the middle card to start it. The mouse
   wheel and the Left / Right arrow keys move along the cards; Enter or Space starts the selected one. (In the Row and
   Grid layouts one click starts a card.)
-- **The lock button:** the faint round padlock in the top-right corner. Press it, type the staff PIN, **OK**. The
+- **The lock button:** the faint round padlock in the top-right corner of the cards (in "BA BayLauncher in a window"
+  it is inside the window, just under the title bar; the window's own **X** closes BayLauncher instead: start it
+  again from the Start menu). Press it, type the staff PIN, **OK**. The
   staff menu: **Desktop**, **Settings**, **Cancel**. The PIN pad and the menu close by themselves after 30 seconds
   without input. While a card is still starting or closing ("Opening ..." / "Closing ..."), the lock button waits;
   once the game runs it works again (if the game covers the cards screen, end the game first). Ctrl+Alt+Del always
@@ -372,6 +383,10 @@ For GSPro, the box **Ready-made clicks** further down fills in the clicks withou
 - **GSPro: stop at the main menu (from VX Smart Start-up):** Play! when needed, then a check that the main menu shows.
   At the end GSPro comes to the front and the pointer is parked.
 
+They work with any launch monitor: they click only GSPro's own menu. "(from VX Smart Start-up)" only says where the
+rules come from (BA Custom Products' start-up tool for ProTee). For a GSPro card without AutoStart they are the
+recommended choice over recorded clicks: they wait for GSPro's words, not a picture, and need no teaching.
+
 What they do, step by step (the numbers are the steps of the list, "click 1 of 3" and so on):
 
 | Step | Window | Waits for | Also counts as the button | Skipped when | Gives up after |
@@ -420,6 +435,12 @@ connected or ready status.
    connected / ready state, then **Change this check...** > **Read this window now**. It lists the words it can read
    there and says whether the check "would go on", "would keep waiting" or "would give up at once". If the words
    differ on your PC, change them in the check (Part 5, "The check editor").
+   - On a PC with one screen, the game or the launch monitor window may cover BayLauncher's windows: Alt+Tab or the
+     taskbar brings them back (Part 2, "Windows basics").
+   - **Then close those programs again** (the game, its connector, the launch monitor software) before **Try this
+     card...**: a card whose programs are already open takes them over instead of starting them, so the try starts
+     nothing, checks nothing and clicks nothing. The **Test card** window says so too ("Close other games first;
+     matching programs that are already open may be taken over by this card.").
 4. For any other program: **Set up a check...** (Part 5).
 
 What a check does when the card starts: the strip says "Getting Play Golf ready: waiting for ... to connect" (or "... to
@@ -447,6 +468,10 @@ These boxes show once the card has at least one click or check.
    - **Park the mouse pointer in the game window's bottom-right corner, out of the way**
    - **Then press a key:** **No key**, or a key such as **A** (in GSPro, A puts the aim back after a click on the
      range). The key is only pressed when the game has the keyboard.
+
+   On a new or recorded card all four start off (**No key**). The ready-made GSPro clicks (stage 6a) set them: to the
+   range, all three ticks and **A**; stop at the main menu, front and park. For a recorded GSPro card that ends on the
+   range, the same as "to the range" works well.
 
 Notices and update buttons need Windows' text reader. Choose **Next**.
 
@@ -533,9 +558,19 @@ Make one card per game: a Multisport card, a second golf game, a "Golf + Video" 
 game needs, even if two cards use the same launch monitor software. Put the cards in order on Settings > **Cards**
 with **Move up** and **Move down**.
 
+Every further card is made in Settings > **Cards** > **Add card** (the first-time setup makes only the first card):
+**Watch me start it** (stage 5) for any game, or, on page 2, **Ready-made setups** (stage 5d) for GSPro with ProTee
+AutoStart or TruGolf Multisport. The builder's ready-made setup asks for the program file itself (it does not search,
+unlike the first-time setup): for TruGolf pick `E6 Product Launcher.exe`, normally in `C:\Program Files\E6 Product
+Launcher`; for AutoStart pick AutoStart's program (Part 2, "Windows basics", "Finding a program's file"). For a bay
+with both, a good order: the first-time setup's **GSPro with ProTee AutoStart** (it finds AutoStart by itself), then
+**Add card** > **Ready-made setups** > TruGolf Multisport.
+
 ## Stage 10: The look and the screens
 
-**The screen for the cards** (if it was not set in the first-time setup, or a screen was added):
+**The screen for the cards.** Check it on every bay with more than one screen, even if it was chosen in the
+first-time setup: in "BA BayLauncher in a window" a wrong choice does not show, and after turning on the cards would
+fill the wrong screen.
 
 1. Settings > **Screens**. The list shows every screen Windows knows: number, device name (such as `\\.\DISPLAY2`),
    size, position, whether it is the main one, and what it shows.
@@ -611,12 +646,19 @@ cards come back.
 
 Only when the cards work in the window and the person knows the ways back.
 
+**Checkpoint first:** in the cards window, press the lock button (the faint padlock inside the window, top right; not
+the window's **X**), type the staff PIN, **OK**: the staff menu shows **Desktop**, **Settings**, **Cancel**. Choose
+**Cancel**. The PIN works. On a PC with more than one screen, Settings > **Screens** > **Identify all screens** has
+confirmed the cards screen is the projector or main TV (stage 10).
+
 1. Sign in to the Windows account the bay will use (the one guests' sessions run in).
 2. Start > **BA BayLauncher** > **Turn on BA BayLauncher for this account**. A black window lists what it does: it saves the
    account's previous setting, sets BayLauncher as that account's start program, puts a **Restore Windows Desktop**
    shortcut on that account's desktop, and ends with "Done. Sign out and back in for the BayLauncher shell to take
    effect." Press any key to close it. It needs no administrator approval and changes only this account.
-3. Sign out and sign back in (or restart the PC). The cards fill the chosen screen; there is no desktop or taskbar.
+3. Restart the PC (Start > power button > **Restart**), or sign out and sign back in. On a bay that signs in by
+   itself, restart: after a sign-out Windows asks for the account's own password or PIN (the Windows one, never the
+   staff PIN). The cards fill the chosen screen; there is no desktop or taskbar.
 4. If the account signs in by itself (Windows automatic sign-in), the bay goes straight to the cards after a restart.
    That is a Windows setting, not part of BayLauncher.
 
@@ -638,18 +680,21 @@ On the turned-on bay, do a guest's whole visit for every card:
 4. Quit the game the way a guest might (its own exit). The rest closes and the cards come back.
 5. Staff: lock button > PIN > **Desktop**: the desktop opens. Wait (or leave it 10 minutes): the countdown and the
    cards come back.
-6. Ctrl+Alt+Del > Task Manager > **Run new task** > `explorer.exe` > OK: the full desktop and taskbar appear. Sign out
-   and back in to return to the cards.
+6. Ctrl+Alt+Del > Task Manager > **Run new task** > `explorer.exe` > OK: the full desktop and taskbar appear.
+   BayLauncher keeps running. To return to the cards: Start > **BA BayLauncher** > **BA BayLauncher in a window (setup
+   and testing)** (on a turned-on bay it brings the full-screen cards back), or restart the PC.
 
 **Checkpoint:** every card passes 1 to 4, and staff can reach the desktop two ways.
 
 ## Stage 14: Hand it over to staff
 
-1. Print **How to get back to the desktop** (Start > BA BayLauncher) and keep it next to the PC.
+1. Print **How to get back to the desktop** (Start > BA BayLauncher; the same sheet the setup offered at the end) and
+   keep it next to the PC.
 2. Make sure the staff who need it know the PIN, and that guests do not.
 3. Show staff: the lock button (top-right corner), the back-to-games button, and where the logs are (Settings >
    **Tools** > **Open the logs folder**).
 4. Optional: the owner guide is at Start > BA BayLauncher > **BA BayLauncher owner guide** (PDF) and in Settings > **? Help**.
+5. Close Settings before guests use the bay: it does not close by itself.
 
 ## Stage 15: Make a backup
 

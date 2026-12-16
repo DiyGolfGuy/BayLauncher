@@ -125,5 +125,42 @@ account**. Other accounts on the PC stay normal.
    lock button waits; Ctrl+Alt+Del always works.
 7. End of the day: shut the PC down as usual.
 
+## Windows basics
+
+The everyday Windows steps a setup needs, for people who seldom use a PC. (Windows 11; Windows 10 is much the same.)
+
+- **The Start menu:** the Windows logo button on the taskbar at the bottom of the screen, or the Windows key on the
+  keyboard. It first shows pinned apps. The easiest way to find a BayLauncher entry: open Start and type
+  `BayLauncher`, then click the entry, for example **BA BayLauncher in a window (setup and testing)**. Or open Start,
+  choose **All** (or **All apps**) and scroll to the folder **BA BayLauncher**. "Start > BA BayLauncher > ..." in this
+  manual means that folder.
+- **Two different "Settings":** **Windows Settings** (Start > the gear **Settings**, or Windows key + I) is Windows' own,
+  for System, Apps, Accounts, Privacy & security. BayLauncher's **Settings** (window "BA BayLauncher settings") opens
+  from the lock button with the staff PIN. This manual writes "Windows Settings" for Windows' one; plain "Settings"
+  means BayLauncher's.
+- **Is this an administrator account?** Windows Settings > **Accounts** > **Your info**: "Administrator" shows under
+  the name. Installing needs one; if the account is not an administrator, Windows asks for an administrator's
+  password when the setup starts.
+- **Task Manager:** Ctrl+Shift+Esc, or Ctrl+Alt+Del and then **Task Manager**. If it opens small, choose **More details**.
+  **Run new task** is at the top. **Startup apps** (on the left) lists programs that start with Windows: select one and
+  choose **Disable** at the top.
+- **The Ctrl+Alt+Del screen** (blue, with **Lock**, **Switch user**, **Sign out**, **Task Manager**): **Cancel** goes back
+  if it was pressed by mistake. (The back-to-games button is a different combination: Ctrl+Alt+Home on a new bay.)
+- **Switching windows:** when a game fills the only screen and hides BayLauncher's window, hold Alt and tap Tab until
+  the BayLauncher window is picked, then let go. Or press the Windows key to show the taskbar and click the BA
+  BayLauncher button on it.
+- **Sign out or restart:** sign out with Start > the person's name or picture at the bottom left > **Sign out**; restart
+  with Start > the power button > **Restart**. On a bay that signs in by itself, **restart** instead of signing out:
+  automatic sign-in only happens when the PC starts, so after a sign-out Windows asks for that account's password.
+- **Two PINs:** Windows' own sign-in PIN or password (typed at Windows' sign-in screen) is not the staff PIN. The staff
+  PIN is only typed at BayLauncher's lock button and in its PIN windows.
+- **Printing a PDF** (the "Back to the desktop" sheet): when it is open, press Ctrl+P, choose the printer, **Print**.
+- **Finding a program's file** (for a **Browse...** or **Choose...** window): right-click the shortcut used today (on
+  the desktop) > **Open file location** shows the file. In the Start menu: right-click the entry > **More** > **Open
+  file location** (that shows the shortcut; right-click it again > **Open file location**). Program files end in
+  `.exe`; Windows may hide the ending (File Explorer > **View** > **Show** > **File name extensions** shows it). In a
+  choose-a-file window, programs are usually under **This PC** > **Local Disk (C:)** > **Program Files**.
+- **A USB stick** for the backup: in a save window it shows on the left under **This PC** with its own name.
+
 ---
 BA BayLauncher manual for AI assistants, made from the owner guide version 2026-12-16 (BA BayLauncher 1.1.0). © 2026 BA Custom Products LLC.

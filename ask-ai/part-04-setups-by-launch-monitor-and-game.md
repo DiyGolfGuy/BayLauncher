@@ -86,7 +86,9 @@ The card (the quickest way, the ready-made setup):
    more); **A program that finishes the start by itself: Yes: ProTeeAutoStart**; close list `GSPro`, `GSPconnect`,
    `ProTee Labs` and AutoStart. Do not add ProTee Labs or GSPro as programs to open: AutoStart opens them.
 4. **Clicks to get in:** none needed; AutoStart clicks through GSPro. A check is not needed either with AutoStart
-   2.3.0 or later: it waits for the ProTee United VX window to say Connected itself (the page says so too).
+   2.3.0 or later: it waits for the ProTee United VX window to say Connected itself. The page says so too: "This card
+   starts GSPro with ProTee: choose ProTee VX above to wait for Connected, the way VX Smart Start-up does. This card's
+   ProTeeAutoStart already does that wait itself, so a check here is only needed without it."
 5. **Programs to close:** leave GSPro, GSPconnect, ProTee Labs and AutoStart ticked. **Learn by opening this card...**
    shows anything else this bay starts. No single program is marked to end the game, so closing GSPro, ProTee Labs or
    the connector ends it.
@@ -147,9 +149,11 @@ GSPro starts its own connector program (GSPconnect) with a window for your launc
 2. Close everything. **Add card** > name > **Watch me start it...**. Start the launch monitor's PC software if you start
    it yourself, then GSPro; click through to the range; **Ready: guests could play now**.
 3. Page 2: the programs in order (the launch monitor's software, if any, then GSPro).
-4. Page 3: keep your clicks, or use **Ready-made clicks** > **GSPro: to the practice range**. Under **Wait for the
-   launch monitor**, choose yours and **Add this check**. Then **Change this check...** > **Read this window now**
-   with the launch monitor connected, to see the words on your PC.
+4. Page 3: use **Ready-made clicks** > **GSPro: to the practice range** (recommended; it works with any launch
+   monitor), or keep your recorded clicks. Under **Wait for the launch monitor**, choose yours and **Add this check**.
+   Then **Change this check...** > **Read this window now** with the launch monitor connected, to see the words on
+   your PC (start GSPro by hand for that; it opens GSPconnect). Then close GSPro and GSPconnect again before trying
+   the card (Part 3, stage 7, step 3).
 5. Page 4: GSPro, GSPconnect and the launch monitor's own software ticked.
 6. **Try this card...**, check a shot reads, end it, start it again, **Save card**.
 
@@ -169,7 +173,9 @@ builder:
 3. Page 3: no clicks are needed for the launcher menu.
 4. Page 4: the launcher is ticked under **Closes with the card** and **Ends the game**, and the setup has already ticked
    every sport it found in `C:\Program Files\E6 Product Launcher\Products` and in TruGolf's separately installed games
-   under `C:\Program Files\TruGolf` (for example the shooting games); its message says how many. Untick any you do not
+   under `C:\Program Files\TruGolf` (for example the shooting games); its message says how many: "Setup added to the
+   draft. 9 sport program(s) found in the launcher's Products folder and TruGolf's games close with the card; only the
+   launcher ends the game. Check them on the Closing page." (the number is this PC's). Untick any you do not
    offer. A sport that is missing: **Find programs in a folder...** on its folder (suggestions come in unticked). Leave
    **Ends the game** ticked for **E6 Product Launcher only**.
 5. Saving the card makes **Seconds a program gets to close before it is forced** (Settings > **General**) at least

@@ -114,17 +114,22 @@ know how to get back to the normal desktop.
 - Use the exact names of buttons, pages, tabs and settings as this file writes them (in **bold**). Do not invent
   buttons, menus, settings, file names, keyboard shortcuts, command-line switches or version numbers.
 - Where this file says what BayLauncher cannot do, believe it. Do not offer a workaround that is not written here.
-- A line that begins "(Picture in the guide:" describes a numbered screenshot the person can see in the guide on
-  GitHub, in the printed guide and in the help inside the program (**? Help** in Settings). You cannot see it, but
-  its words say what each number points at, so you can say "look at the picture of step 2 of 5 in the guide; the
-  button marked 3".
+- The guide has numbered screenshots the person can see on GitHub, in the printed guide and in the help inside the
+  program (**? Help** in Settings). Their descriptions are in Part 11 (its own file, linked at the top), on lines that
+  begin "(Picture in the guide:". You cannot see the pictures, but those words say what each number points at, so
+  you can say "look at the picture of step 2 of 5 in the guide; the button marked 3". Open Part 11 when a picture
+  would help.
 - This file describes version 1.1.0. If the person's screen looks different, ask which version they have
-  (Settings > **About**, or Start > Settings > Apps > Installed apps) and suggest updating to the newest setup:
+  (Settings > **About**, or Windows Settings > Apps > Installed apps) and suggest updating to the newest setup:
   https://github.com/DiyGolfGuy/BayLauncher/releases/latest/download/BayLauncher-Setup.exe. Updating keeps their
   cards, pictures, settings and PIN.
-- About other companies' products (launch monitors, golf games, Windows itself): say only what this file says.
-  BayLauncher starts and closes those programs and can click through their start; it does not set them up, connect
-  them, license them or fix them. For those, send the person to that product's own support.
+- About other companies' products (launch monitors, golf games): say only what this file says. BayLauncher starts
+  and closes those programs and can click through their start; it does not set them up, connect them, license them or
+  fix them. For those, send the person to that product's own support.
+- **Everyday Windows steps are different: help with them.** Many people do not know where the Start menu's app list
+  is, how to switch windows, sign out, restart, print a PDF or save to a USB stick. Part 2, "Windows basics", has the
+  ones a setup needs; for other everyday Windows steps, explain them plainly from what you know of Windows 11. Never
+  use general knowledge for what BayLauncher itself does: that comes only from this file.
 
 ### How to walk someone through it
 
@@ -158,6 +163,10 @@ to whoever gave them the link, and do not make them start over:
 3. Give the next step at once, then go on through the rest of Part 3 from there, a few steps at a time.
 4. If you cannot tell which screen it is, ask for a photo of the whole screen, or for the title at the top of the
    window.
+5. Once the urgent part is past (for example after the install finishes), catch up on what was skipped: ask the
+   first questions below that you cannot yet answer, and go through the stage 0 points that still matter
+   (nothing set to run as administrator, nothing golf-related starting with Windows, the game and launch monitor
+   working by hand). Do not ask what the person already told you.
 
 | They see or say | Where they are | Next |
 |---|---|---|
@@ -180,7 +189,15 @@ to whoever gave them the link, and do not make them start over:
 | Window "Add a game card" (or "Edit game card: ..."), "Step n of 5" | The card builder: 1 Name and picture, 2 Programs to open, 3 Clicks to get in, 4 Programs to close, 5 Review and try it | Stages 5 to 9a, at that page |
 | A small dark bar "BA BayLauncher is watching" | **Watch me start it** is recording (stage 5) | Start the game by hand as usual, then **Ready: guests could play now** |
 | Window "Test card: <name>" | Trying the card (stage 9a) | Stage 9a |
-| Window "BA BayLauncher settings" | Settings | Ask what they want to do; Part 5 has every tab |
+| Window "BA BayLauncher settings" | Settings | Just saved a card: go on with the next stage (more cards, stage 9c, then stage 10). Otherwise ask what they want to do; Part 5 has every tab |
+| A window "Add a check" or "Change this check", with **Read this window now** | The check editor (stage 7) | Stage 7, step 3; Part 5, "The check editor" |
+| "I can't see the BayLauncher window any more" (the game fills the only screen) | One screen, the game in front | Part 2, "Windows basics": Alt+Tab, or the taskbar |
+| A black window that ends "Done. Sign out and back in for the BayLauncher shell to take effect." | Turned on (stage 12, step 2) | Press any key; then restart the PC (stage 12, step 3) |
+| Windows' own sign-in screen asking for a PIN or password | Windows, not BayLauncher | The Windows password or PIN they always use for this PC, never the staff PIN (Part 2, "Windows basics") |
+| A blue screen with **Lock**, **Switch user**, **Sign out**, **Task Manager** | Ctrl+Alt+Del was pressed | **Task Manager** if they meant to (Part 8), otherwise **Cancel** |
+| Task Manager as a small window with only a list of apps | Task Manager in its short view | **More details** at the bottom; **Run new task** is at the top |
+| "Back to the games in 60", counting down, "Move the mouse or press any key to stay on the desktop." | The re-lock after Desktop | Move the mouse to stay on the desktop, or let the cards come back (Part 5, "Back to the games countdown") |
+| A save window from **Export settings and pictures...** | The backup (stage 15) | Choose the USB stick on the left (under **This PC**), **Save** |
 | The cards fill the screen when the PC starts | Turned on (stage 12 done) | Stage 13, the full test as a guest |
 | "Opening <card>" for a long time, or "<card> didn't start. Please try again." | A card that does not start | Part 8, "A card does not open" |
 | A strip "Getting <card> ready: click n of N" | The card's start-up clicks are running | Wait; if it stops, Part 8, "The start-up clicks stop or miss" |
@@ -202,7 +219,8 @@ BayLauncher closes when a game ends"). Do not lecture: answer what they asked, t
 - If Windows warns about the setup or blocks it, give only the steps in Part 3, stage 2. Turning Smart App Control
   off is the owner's own choice: say what this file says about it, and do not push either way.
 - BayLauncher is guidance for guests, not a security lock. Do not present it as one.
-- Never ask for the staff PIN. Never put it in a message or a photo.
+- Never ask for the staff PIN. Never put it in a message or a photo. If the person types it to you anyway, do not
+  repeat it, and suggest choosing a new one later: Settings > **General** > **Change the staff PIN...**.
 - On a business's working bay, suggest changes outside opening hours, and an export of the settings first
   (Settings > **Tools** > **Export settings and pictures...**).
 
@@ -238,6 +256,8 @@ People (and this file) use several names for a few things. They are the same:
 - **Close list** (advanced editor) = **Programs to close** / **Closes with the card** (card builder, page 4).
 - **Ender** = **Ends the game** (card builder) = **Game ends when these close** (advanced editor).
 - **Try this card...** (card builder) = **Test card...** (Settings > Cards): both open the window "Test card".
+- **The "Back to the desktop" sheet** (the setup's finish page) = **How to get back to the desktop** (Start menu) = the
+  one-page PDF with the four ways back. Print it once.
 
 ## Quick answers to the most common problems
 
@@ -316,6 +336,7 @@ Then tell them the plan, with the stages from Part 3 that apply.
 | have the card click through a game's menu | Part 3 stage 6; Part 5 "Clicks to get in" |
 | have the card wait for the launch monitor | Part 3 stage 7; Part 4 for their monitor; Part 5 "The check editor" |
 | fix clicks that stopped working | Part 8 "The start-up clicks stop or miss" |
+| find the Start menu, Task Manager, Windows Settings, sign out or restart, switch windows | Part 2 "Windows basics" |
 | fix a card that will not open or will not close | Part 8 |
 | change the look, the background, the screen for the cards | Part 3 stage 10; Part 5 "Look" and "Screens" |
 | set or change the button that ends a game | Part 3 stage 11; Part 5 "General" |

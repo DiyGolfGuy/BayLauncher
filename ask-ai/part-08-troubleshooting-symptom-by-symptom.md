@@ -194,8 +194,9 @@ that count as this button**, or **Teach this click again...**.
 
 AutoStart 2.3.0 and later closes GSPro, the connector and ProTee Labs when the VX does not connect within two minutes,
 and starts ProTee Labs again. Without **A program that finishes the start by itself: Yes: ProTeeAutoStart**, BayLauncher
-takes that as the game ending and shows the cards. Open the card (**Edit with guide...**, page 2) and choose it. Cards
-made with **Watch me start it**, with the first-time setup's GSPro choice, or before BayLauncher 1.0.10 do not have it.
+takes that as the game ending and shows the cards. Open the card (**Edit with guide...**, page 2) and choose it. The
+first-time setup's GSPro choice, the ready-made setup and **Watch me start it** (when it saw AutoStart start the
+others) set it; cards made before BayLauncher 1.0.10, or with **Pick the programs myself**, may not have it.
 On BayLauncher older than 1.0.10: untick AutoStart's own "Wait for Connected".
 
 ## The game ends by itself, or the cards come back during play

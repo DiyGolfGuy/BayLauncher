@@ -36,7 +36,7 @@ BA BayLauncher manual for AI assistants, part 10 of 11. The whole manual in one 
 | `C:\ProgramData\BayLauncher\shell-backup.txt` | The account's previous start setting, saved by Turn on. |
 | `C:\ProgramData\BayLauncher\SAFE.txt` | Only if staff make it: the next sign-in gets the normal desktop, and BayLauncher does not open at all (in a window it says why) until it is deleted. |
 | `%LOCALAPPDATA%\BA Custom Products\BayLauncher\WebsitePanelPreview\profiles` | The website panel's private browsing folders. |
-| Start menu > **BayLauncher** | The entries in Part 5. |
+| Start menu > **BA BayLauncher** | The entries in Part 5. |
 | The account's desktop | **Restore Windows Desktop** (after Turn on). |
 
 Updating keeps everything in `C:\ProgramData\BayLauncher`. Uninstalling asks whether to delete it.
