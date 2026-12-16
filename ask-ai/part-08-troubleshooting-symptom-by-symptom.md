@@ -179,6 +179,10 @@ that count as this button**, or **Teach this click again...**.
   contains**; **Pick an open window...** leaves version numbers out by itself), or
   the window is not open yet at that point (move the check later with **▼ Later**).
 - "None of the check's words are there now": type the word your window shows when it is ready.
+- The connector window shows a **Connect** button that nobody pressed (FlightScope, Foresight / Bushnell): its
+  auto-connect option is off, and the card has no click on Connect (often after **Ready-made clicks** replaced the
+  recorded ones). Tick the connector's auto-connect option (Part 4), or make the card again with **Watch me start
+  it** and press Connect while it watches; keep those recorded clicks.
 - "BayLauncher could not read any words in that window": the status is only a coloured light or a picture (a check
   cannot read it), or the program draws its own text behind another window: tick **Bring its window forward to read
   it**.

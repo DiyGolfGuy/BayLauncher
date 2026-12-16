@@ -130,10 +130,13 @@ account**. Other accounts on the PC stay normal.
 The everyday Windows steps a setup needs, for people who seldom use a PC. (Windows 11; Windows 10 is much the same.)
 
 - **The Start menu:** the Windows logo button on the taskbar at the bottom of the screen, or the Windows key on the
-  keyboard. It first shows pinned apps. The easiest way to find a BayLauncher entry: open Start and type
-  `BayLauncher`, then click the entry, for example **BA BayLauncher in a window (setup and testing)**. Or open Start,
-  choose **All** (or **All apps**) and scroll to the folder **BA BayLauncher**. "Start > BA BayLauncher > ..." in this
-  manual means that folder.
+  keyboard. It first shows pinned apps. To find an entry, open Start and type its name: `BayLauncher` finds the ones
+  with BayLauncher in their name (such as **BA BayLauncher in a window (setup and testing)** and **Turn on BA
+  BayLauncher for this account**); for **Restore Windows Desktop**, **How to get back to the desktop** and **Reset the
+  staff PIN** type those words. Or open Start, choose **All** (or **All apps**) and scroll to the folder **BA
+  BayLauncher**, which holds them all. "Start > BA BayLauncher > ..." in this manual means that folder.
+- **The downloaded setup:** File Explorer (the folder button on the taskbar) > **Downloads**, or Ctrl+J in the browser
+  shows the downloads list; double-click `BayLauncher-Setup.exe`.
 - **Two different "Settings":** **Windows Settings** (Start > the gear **Settings**, or Windows key + I) is Windows' own,
   for System, Apps, Accounts, Privacy & security. BayLauncher's **Settings** (window "BA BayLauncher settings") opens
   from the lock button with the staff PIN. This manual writes "Windows Settings" for Windows' one; plain "Settings"

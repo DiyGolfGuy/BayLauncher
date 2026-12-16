@@ -187,9 +187,10 @@ to whoever gave them the link, and do not make them start over:
 | Window "Test card: <name>" | Trying the card (stage 9a) | Stage 9a |
 | Window "BA BayLauncher settings" | Settings | Just saved a card: go on with the next stage (more cards, stage 9c, then stage 10). Otherwise ask what they want to do; Part 5 has every tab |
 | A window "Add a check" or "Change this check", with **Read this window now** | The check editor (stage 7) | Stage 7, step 3; Part 5, "The check editor" |
-| "I can't see the BayLauncher window any more" (the game fills the only screen) | One screen, the game in front | Part 2, "Windows basics": Alt+Tab, or the taskbar |
+| "I can't see the BayLauncher window any more" (the game is in front of it, or it is on the other screen) | The game in front, or the other screen | Part 2, "Windows basics": Alt+Tab, or the taskbar |
 | A black window that ends "Done. Sign out and back in for the BayLauncher shell to take effect." | Turned on (stage 12, step 2) | Press any key; then restart the PC (stage 12, step 3) |
-| Windows' own sign-in screen asking for a PIN or password | Windows, not BayLauncher | The Windows password or PIN they always use for this PC, never the staff PIN (Part 2, "Windows basics") |
+| Windows' own sign-in screen asking for a PIN or password | Windows, not BayLauncher | The Windows password or PIN they use for this PC, never the staff PIN. If they never type one (the PC signs in by itself): the power button at the bottom right of that screen > **Restart** (Part 2, "Windows basics") |
+| "I downloaded it" but have not opened it yet | Before stage 2 | Find `BayLauncher-Setup.exe`: File Explorer > **Downloads**, or Ctrl+J in the browser. If they are not sure where the file came from, download it again from the official link (stage 1) |
 | A blue screen with **Lock**, **Switch user**, **Sign out**, **Task Manager** | Ctrl+Alt+Del was pressed | **Task Manager** if they meant to (Part 8), otherwise **Cancel** |
 | Task Manager as a small window with only a list of apps | Task Manager in its short view | **More details** at the bottom; **Run new task** is at the top |
 | "Back to the games in 60", counting down, "Move the mouse or press any key to stay on the desktop." | The re-lock after Desktop | Move the mouse to stay on the desktop, or let the cards come back (Part 5, "Back to the games countdown") |
@@ -252,6 +253,8 @@ People (and this file) use several names for a few things. They are the same:
 - **Close list** (advanced editor) = **Programs to close** / **Closes with the card** (card builder, page 4).
 - **Ender** = **Ends the game** (card builder) = **Game ends when these close** (advanced editor).
 - **Try this card...** (card builder) = **Test card...** (Settings > Cards): both open the window "Test card".
+- **"Sign out and back in"** (in this manual and in BayLauncher's messages) = **restart the PC**: either one does it. On
+  a PC that signs in by itself, always restart: after a sign-out Windows asks for the account's password.
 - **The "Back to the desktop" sheet** (the setup's finish page) = **How to get back to the desktop** (Start menu) = the
   one-page PDF with the four ways back. Print it once.
 
@@ -479,10 +482,13 @@ account**. Other accounts on the PC stay normal.
 The everyday Windows steps a setup needs, for people who seldom use a PC. (Windows 11; Windows 10 is much the same.)
 
 - **The Start menu:** the Windows logo button on the taskbar at the bottom of the screen, or the Windows key on the
-  keyboard. It first shows pinned apps. The easiest way to find a BayLauncher entry: open Start and type
-  `BayLauncher`, then click the entry, for example **BA BayLauncher in a window (setup and testing)**. Or open Start,
-  choose **All** (or **All apps**) and scroll to the folder **BA BayLauncher**. "Start > BA BayLauncher > ..." in this
-  manual means that folder.
+  keyboard. It first shows pinned apps. To find an entry, open Start and type its name: `BayLauncher` finds the ones
+  with BayLauncher in their name (such as **BA BayLauncher in a window (setup and testing)** and **Turn on BA
+  BayLauncher for this account**); for **Restore Windows Desktop**, **How to get back to the desktop** and **Reset the
+  staff PIN** type those words. Or open Start, choose **All** (or **All apps**) and scroll to the folder **BA
+  BayLauncher**, which holds them all. "Start > BA BayLauncher > ..." in this manual means that folder.
+- **The downloaded setup:** File Explorer (the folder button on the taskbar) > **Downloads**, or Ctrl+J in the browser
+  shows the downloads list; double-click `BayLauncher-Setup.exe`.
 - **Two different "Settings":** **Windows Settings** (Start > the gear **Settings**, or Windows key + I) is Windows' own,
   for System, Apps, Accounts, Privacy & security. BayLauncher's **Settings** (window "BA BayLauncher settings") opens
   from the lock button with the staff PIN. This manual writes "Windows Settings" for Windows' one; plain "Settings"
@@ -706,14 +712,17 @@ The pages:
 
 ## Stage 4: Finding your way around
 
-- **The cards window.** In "BA BayLauncher in a window" the cards show in a normal window; on a bay that is turned on,
-  they fill the chosen screen. Every other screen shows the background picture.
+- **The cards window.** In "BA BayLauncher in a window" the cards show in a normal window in the middle of the screen
+  chosen for the cards (usually the projector), and the setup and the card builder open over it: with two screens,
+  look there. A window can be dragged by its title bar to the other screen while setting up. On a bay that is turned
+  on, the cards fill the chosen screen. Every other screen shows the background picture.
 - **Choosing a card:** click a side card to bring it to the middle; click the middle card to start it. The mouse
   wheel and the Left / Right arrow keys move along the cards; Enter or Space starts the selected one. (In the Row and
   Grid layouts one click starts a card.)
 - **The lock button:** the faint round padlock in the top-right corner of the cards (in "BA BayLauncher in a window"
   it is inside the window, just under the title bar; the window's own **X** closes BayLauncher instead: start it
-  again from the Start menu). Press it, type the staff PIN, **OK**. The
+  again from the Start menu. The X cannot be used while the card builder is open, so an unsaved card is not lost that
+  way). Press it, type the staff PIN, **OK**. The
   staff menu: **Desktop**, **Settings**, **Cancel**. The PIN pad and the menu close by themselves after 30 seconds
   without input. While a card is still starting or closing ("Opening ..." / "Closing ..."), the lock button waits;
   once the game runs it works again (if the game covers the cards screen, end the game first). Ctrl+Alt+Del always
@@ -742,7 +751,11 @@ can only see programs that start while it watches. End any running card first.
    **Next**.
 3. **Page 2, Programs to open.** Two boxes: **Watch me start it** (marked Easiest) and **Pick the programs myself**.
    Choose **Watch me start it...**.
-4. A message explains the three steps. Choose **OK**. BayLauncher's windows step aside and the Windows desktop shows
+4. A message explains the three steps: "BayLauncher will step aside and show your Windows desktop. 1. First close your
+   golf programs if any are open, so BayLauncher can see them start. 2. Start everything this game needs, the way you
+   always do, and click through until guests could start playing. 3. Press Ready on the small BayLauncher bar. Only the
+   programs that start and your left mouse clicks are noted. Nothing is saved until you choose Save card." Choose
+   **OK**. BayLauncher's windows step aside and the Windows desktop shows
    (on a bay that starts into the cards, the desktop and taskbar are started for you). A small dark bar with a red
    border appears at the bottom right: **BA BayLauncher is watching**. It first says "Getting your desktop ready...",
    then "Start your game the way you always do...". The bar can be dragged out of the way.
@@ -898,7 +911,9 @@ For GSPro, the box **Ready-made clicks** further down fills in the clicks withou
 
 They work with any launch monitor: they click only GSPro's own menu. "(from VX Smart Start-up)" only says where the
 rules come from (BA Custom Products' start-up tool for ProTee). For a GSPro card without AutoStart they are the
-recommended choice over recorded clicks: they wait for GSPro's words, not a picture, and need no teaching.
+recommended choice over recorded clicks when every recorded click is in GSPro's own menus: they wait for GSPro's
+words, not a picture, and need no teaching. They replace all of the card's clicks, so a recorded click in another
+window (such as **Connect** in the launch monitor's connector window) would be lost: keep the recorded clicks then.
 
 What they do, step by step (the numbers are the steps of the list, "click 1 of 3" and so on):
 
@@ -948,8 +963,8 @@ connected or ready status.
    connected / ready state, then **Change this check...** > **Read this window now**. It lists the words it can read
    there and says whether the check "would go on", "would keep waiting" or "would give up at once". If the words
    differ on your PC, change them in the check (Part 5, "The check editor").
-   - On a PC with one screen, the game or the launch monitor window may cover BayLauncher's windows: Alt+Tab or the
-     taskbar brings them back (Part 2, "Windows basics").
+   - The game or the launch monitor window may cover BayLauncher's windows (on one screen, or when both are on the
+     projector): Alt+Tab or the taskbar brings them back (Part 2, "Windows basics").
    - **Then close those programs again** (the game, its connector, the launch monitor software) before **Try this
      card...**: a card whose programs are already open takes them over instead of starting them, so the try starts
      nothing, checks nothing and clicks nothing. The **Test card** window says so too ("Close other games first;
@@ -1168,7 +1183,8 @@ confirmed the cards screen is the projector or main TV (stage 10).
 2. Start > **BA BayLauncher** > **Turn on BA BayLauncher for this account**. A black window lists what it does: it saves the
    account's previous setting, sets BayLauncher as that account's start program, puts a **Restore Windows Desktop**
    shortcut on that account's desktop, and ends with "Done. Sign out and back in for the BayLauncher shell to take
-   effect." Press any key to close it. It needs no administrator approval and changes only this account.
+   effect." Press any key to close it. Whatever it says, restarting does the same; on a PC that signs in by itself,
+   restart instead of signing out (step 3). It needs no administrator approval and changes only this account.
 3. Restart the PC (Start > power button > **Restart**), or sign out and sign back in. On a bay that signs in by
    itself, restart: after a sign-out Windows asks for the account's own password or PIN (the Windows one, never the
    staff PIN). The cards fill the chosen screen; there is no desktop or taskbar.
@@ -1369,8 +1385,12 @@ GSPro starts its own connector program (GSPconnect) with a window for your launc
 2. Close everything. **Add card** > name > **Watch me start it...**. Start the launch monitor's PC software if you start
    it yourself, then GSPro; click through to the range; **Ready: guests could play now**.
 3. Page 2: the programs in order (the launch monitor's software, if any, then GSPro).
-4. Page 3: use **Ready-made clicks** > **GSPro: to the practice range** (recommended; it works with any launch
-   monitor), or keep your recorded clicks. Under **Wait for the launch monitor**, choose yours and **Add this check**.
+4. Page 3: when every recorded click is in GSPro's own menus (Play!, PRACTICE, the range), use **Ready-made clicks** >
+   **GSPro: to the practice range** (recommended; it works with any launch monitor). **But if a click is made in the
+   launch monitor's connector window** (for example **Connect** for FlightScope or Foresight, when its auto-connect is
+   not ticked), keep your recorded clicks: the ready-made clicks replace every click, so that one would be lost and the
+   check would wait for a launch monitor nobody connected. Better still, tick the connector's auto-connect (step 1) so
+   no click on Connect is needed. Under **Wait for the launch monitor**, choose yours and **Add this check**.
    Then **Change this check...** > **Read this window now** with the launch monitor connected, to see the words on
    your PC (start GSPro by hand for that; it opens GSPconnect). Then close GSPro and GSPconnect again before trying
    the card (Part 3, stage 7, step 3).
@@ -2467,6 +2487,10 @@ that count as this button**, or **Teach this click again...**.
   contains**; **Pick an open window...** leaves version numbers out by itself), or
   the window is not open yet at that point (move the check later with **▼ Later**).
 - "None of the check's words are there now": type the word your window shows when it is ready.
+- The connector window shows a **Connect** button that nobody pressed (FlightScope, Foresight / Bushnell): its
+  auto-connect option is off, and the card has no click on Connect (often after **Ready-made clicks** replaced the
+  recorded ones). Tick the connector's auto-connect option (Part 4), or make the card again with **Watch me start
+  it** and press Connect while it watches; keep those recorded clicks.
 - "BayLauncher could not read any words in that window": the status is only a coloured light or a picture (a check
   cannot read it), or the program draws its own text behind another window: tick **Bring its window forward to read
   it**.

@@ -191,9 +191,10 @@ to whoever gave them the link, and do not make them start over:
 | Window "Test card: <name>" | Trying the card (stage 9a) | Stage 9a |
 | Window "BA BayLauncher settings" | Settings | Just saved a card: go on with the next stage (more cards, stage 9c, then stage 10). Otherwise ask what they want to do; Part 5 has every tab |
 | A window "Add a check" or "Change this check", with **Read this window now** | The check editor (stage 7) | Stage 7, step 3; Part 5, "The check editor" |
-| "I can't see the BayLauncher window any more" (the game fills the only screen) | One screen, the game in front | Part 2, "Windows basics": Alt+Tab, or the taskbar |
+| "I can't see the BayLauncher window any more" (the game is in front of it, or it is on the other screen) | The game in front, or the other screen | Part 2, "Windows basics": Alt+Tab, or the taskbar |
 | A black window that ends "Done. Sign out and back in for the BayLauncher shell to take effect." | Turned on (stage 12, step 2) | Press any key; then restart the PC (stage 12, step 3) |
-| Windows' own sign-in screen asking for a PIN or password | Windows, not BayLauncher | The Windows password or PIN they always use for this PC, never the staff PIN (Part 2, "Windows basics") |
+| Windows' own sign-in screen asking for a PIN or password | Windows, not BayLauncher | The Windows password or PIN they use for this PC, never the staff PIN. If they never type one (the PC signs in by itself): the power button at the bottom right of that screen > **Restart** (Part 2, "Windows basics") |
+| "I downloaded it" but have not opened it yet | Before stage 2 | Find `BayLauncher-Setup.exe`: File Explorer > **Downloads**, or Ctrl+J in the browser. If they are not sure where the file came from, download it again from the official link (stage 1) |
 | A blue screen with **Lock**, **Switch user**, **Sign out**, **Task Manager** | Ctrl+Alt+Del was pressed | **Task Manager** if they meant to (Part 8), otherwise **Cancel** |
 | Task Manager as a small window with only a list of apps | Task Manager in its short view | **More details** at the bottom; **Run new task** is at the top |
 | "Back to the games in 60", counting down, "Move the mouse or press any key to stay on the desktop." | The re-lock after Desktop | Move the mouse to stay on the desktop, or let the cards come back (Part 5, "Back to the games countdown") |
@@ -256,6 +257,8 @@ People (and this file) use several names for a few things. They are the same:
 - **Close list** (advanced editor) = **Programs to close** / **Closes with the card** (card builder, page 4).
 - **Ender** = **Ends the game** (card builder) = **Game ends when these close** (advanced editor).
 - **Try this card...** (card builder) = **Test card...** (Settings > Cards): both open the window "Test card".
+- **"Sign out and back in"** (in this manual and in BayLauncher's messages) = **restart the PC**: either one does it. On
+  a PC that signs in by itself, always restart: after a sign-out Windows asks for the account's password.
 - **The "Back to the desktop" sheet** (the setup's finish page) = **How to get back to the desktop** (Start menu) = the
   one-page PDF with the four ways back. Print it once.
 

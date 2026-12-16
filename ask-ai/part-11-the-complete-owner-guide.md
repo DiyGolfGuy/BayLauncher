@@ -1088,7 +1088,8 @@ one account at a time. Use the account the bay signs in with.
 2. Start > BA BayLauncher > **Turn on BA BayLauncher for this account**. A black window lists what it did (ending with
    "Done. Sign out and back in..."; press any key to close it), and a **Restore Windows Desktop** shortcut appears on
    that account's desktop.
-3. Sign out and sign back in. The cards fill the screen.
+3. Restart the PC (or sign out and sign back in). On a PC that signs in by itself, restart: after a sign-out Windows
+   asks for the account's password. The cards fill the screen.
 
 ### Turn it off
 1. Get to the desktop (see [Getting back to the Windows desktop](https://github.com/DiyGolfGuy/BayLauncher/blob/main/guide/back-to-the-desktop.md)).

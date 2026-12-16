@@ -149,8 +149,12 @@ GSPro starts its own connector program (GSPconnect) with a window for your launc
 2. Close everything. **Add card** > name > **Watch me start it...**. Start the launch monitor's PC software if you start
    it yourself, then GSPro; click through to the range; **Ready: guests could play now**.
 3. Page 2: the programs in order (the launch monitor's software, if any, then GSPro).
-4. Page 3: use **Ready-made clicks** > **GSPro: to the practice range** (recommended; it works with any launch
-   monitor), or keep your recorded clicks. Under **Wait for the launch monitor**, choose yours and **Add this check**.
+4. Page 3: when every recorded click is in GSPro's own menus (Play!, PRACTICE, the range), use **Ready-made clicks** >
+   **GSPro: to the practice range** (recommended; it works with any launch monitor). **But if a click is made in the
+   launch monitor's connector window** (for example **Connect** for FlightScope or Foresight, when its auto-connect is
+   not ticked), keep your recorded clicks: the ready-made clicks replace every click, so that one would be lost and the
+   check would wait for a launch monitor nobody connected. Better still, tick the connector's auto-connect (step 1) so
+   no click on Connect is needed. Under **Wait for the launch monitor**, choose yours and **Add this check**.
    Then **Change this check...** > **Read this window now** with the launch monitor connected, to see the words on
    your PC (start GSPro by hand for that; it opens GSPconnect). Then close GSPro and GSPconnect again before trying
    the card (Part 3, stage 7, step 3).
